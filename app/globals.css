@@ -39,7 +39,7 @@
   --gray-12: oklch(0.23 0.0045 70);
   --selection-highlight: oklch(0.9 0.17 105 / 0.58);
   --signal: oklch(0.62 0.17 45);
-  --background: var(--gray-1);
+  --background: white;
   --foreground: var(--gray-12);
   --card: var(--gray-2);
   --muted-foreground: var(--gray-8);
@@ -56,6 +56,7 @@
 }
 
 .dark {
+  --background: var(--gray-1);
   --grain-opacity: 0.22;
   --guide-opacity: 0.4;
   --gray-1: oklch(0.16 0.006 80);
@@ -78,6 +79,7 @@
 
 html {
   color-scheme: light;
+  scrollbar-gutter: stable;
 }
 
 html.dark {
@@ -101,19 +103,6 @@ body {
   outline: 1px solid var(--gray-9);
   outline-offset: 3px;
   border-radius: 2px;
-}
-
-/* ── Ambient background: paper grain + drafting guides (from cali.so) ── */
-.paper-grain {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  user-select: none;
-  /* opacity: var(--grain-opacity); */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.06 0'/%3E%3C/filter%3E%3Crect width='128' height='128' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-repeat: repeat;
-  background-size: 128px 128px;
 }
 
 .column-guides {
@@ -440,9 +429,11 @@ body {
     background 150ms ease,
     color 150ms ease,
     scale 100ms ease;
+  outline: none;
 }
 
 .dock-item:hover,
+.dock-item:focus-visible,
 .dock-item[data-active] {
   background: var(--hover);
   color: var(--foreground);
@@ -676,5 +667,62 @@ body {
 }
 
 .footer-icon-link:hover {
+  color: var(--foreground);
+}
+
+/* Experience timeline: vertical line with a hollow node per entry. */
+.timeline {
+  position: relative;
+  padding-left: 2.25rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0;
+  left: 0.5625rem;
+  width: var(--border-hairline);
+  background: var(--border);
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 2.5rem;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-node {
+  position: absolute;
+  top: 0.0625rem;
+  left: -2.25rem;
+  width: 1.125rem;
+  height: 1.125rem;
+  border: var(--border-hairline) solid var(--gray-5);
+  border-radius: 999px;
+  background: var(--background);
+}
+
+/* Skill chip: bordered mono tag; hover strengthens text, border and background. */
+.skill-chip {
+  padding: 0.25rem 0.5rem;
+  border: var(--border-hairline) solid var(--border);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  color: var(--muted-foreground);
+  transition:
+    color 150ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.skill-chip:hover {
+  border-color: var(--gray-6);
+  background: var(--hover);
   color: var(--foreground);
 }

@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
-import { PageHeader, SectionTitle } from '~/components/ui'
+import { ExperienceTimeline, PageHeader, SectionTitle, SkillGroups } from '~/components/ui'
 import { asset } from '~/lib/asset'
-import { education, profile, projects, skills } from '~/lib/content'
+import { education, experience, highlights, profile, projects, skills } from '~/lib/content'
 
 export const metadata: Metadata = { title: 'Resume' }
 
-/** Resume: summary, education, projects and skills with a CV download. */
+/** Resume: summary, highlights, skills, experience, education and personal projects with a CV download. */
 export default function ResumePage() {
   return (
     <>
@@ -23,10 +23,29 @@ export default function ResumePage() {
       <section className="section">
         <SectionTitle index="01">Summary</SectionTitle>
         <p className="page-introduction mt-4">{profile.bio.join(' ')}</p>
+        <ul className="mt-4">
+          {highlights.map((item) => (
+            <li key={item} className="hairline-top page-introduction py-3">
+              {item}
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="section">
-        <SectionTitle index="02">Education</SectionTitle>
+        <SectionTitle index="02">Technical skills</SectionTitle>
+        <SkillGroups groups={skills} />
+      </section>
+
+      <section className="section">
+        <SectionTitle index="03">Experience</SectionTitle>
+        <div className="mt-6">
+          <ExperienceTimeline items={experience} detailed />
+        </div>
+      </section>
+
+      <section className="section">
+        <SectionTitle index="04">Education</SectionTitle>
         <ul className="mt-4">
           {education.map((item) => (
             <li key={item.school} className="hairline-top py-3">
@@ -41,7 +60,7 @@ export default function ResumePage() {
       </section>
 
       <section className="section">
-        <SectionTitle index="03">Projects</SectionTitle>
+        <SectionTitle index="05">Personal projects</SectionTitle>
         <ul className="mt-4">
           {projects.map((project) => (
             <li key={project.slug} className="hairline-top py-3">
@@ -54,18 +73,6 @@ export default function ResumePage() {
             </li>
           ))}
         </ul>
-      </section>
-
-      <section className="section">
-        <SectionTitle index="04">Skills</SectionTitle>
-        <dl className="mt-4">
-          {skills.map((group) => (
-            <div key={group.group} className="hairline-top flex flex-col gap-1 py-3 sm:flex-row sm:gap-6">
-              <dt className="w-44 shrink-0 text-muted-foreground">{group.group}</dt>
-              <dd>{group.items.join(', ')}</dd>
-            </div>
-          ))}
-        </dl>
       </section>
     </>
   )

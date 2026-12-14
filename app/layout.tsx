@@ -10,7 +10,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: { default: profile.name + ' | ' + profile.role, template: '%s — ' + profile.name },
-  description: 'Portfolio of ' + profile.name + ', a frontend developer and UI designer in Ho Chi Minh City.',
+  description: 'Portfolio of ' + profile.name + ', a frontend developer in Ho Chi Minh City.',
 }
 
 /** Root layout: theme, ambient background, dock and footer. */
@@ -22,7 +22,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="flex min-h-screen flex-col">
         <ThemeProvider>
-          <div className="paper-grain" aria-hidden />
           <div className="column-guides" aria-hidden>
             <span className="column-guide-v" />
             <span className="column-guide-v" />

@@ -25,4 +25,4 @@ npm run dev
 
 All copy lives in `lib/content.ts` (profile, projects, posts, skills). Pages read from it; edit there.
 
-Keyboard: press `G` then `H` / `W` / `T` / `A` / `R` to jump to Home / Work / Thinking / About / Resume.
+Keyboard: press `H` / `W` / `T` / `A` / `R` to jump to Home / Work / Thinking / About / Resume.

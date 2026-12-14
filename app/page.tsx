@@ -1,8 +1,8 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { now, posts, profile, projects } from '~/lib/content'
+import { experience, now, posts, profile, projects } from '~/lib/content'
 import { asset } from '~/lib/asset'
-import { PostRow, ProjectRow, SectionTitle } from '~/components/ui'
+import { ExperienceTimeline, PostRow, ProjectRow, SectionTitle } from '~/components/ui'
 import { ROUTES } from '~/lib/routes'
 import { enterDelay, HERO_PORTRAIT_DELAY, LIST_STAGGER, SECTION_DELAY, WORK_LIST_DELAY } from '~/lib/ui'
 
@@ -36,7 +36,21 @@ export default function HomePage() {
 
       <section className="section">
         <div className="flex items-center justify-between gap-4">
-          <SectionTitle index="01" delay={SECTION_DELAY.work}>
+          <SectionTitle index="01" delay={SECTION_DELAY.experience}>
+            Experience
+          </SectionTitle>
+          <Link href={ROUTES.resume} className="enter text-muted-foreground transition-colors hover:text-foreground">
+            Full resume
+          </Link>
+        </div>
+        <div className="mt-6">
+          <ExperienceTimeline items={experience} />
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="flex items-center justify-between gap-4">
+          <SectionTitle index="02" delay={SECTION_DELAY.work}>
             Selected work
           </SectionTitle>
           <Link href={ROUTES.work} className="enter text-muted-foreground transition-colors hover:text-foreground">
@@ -54,7 +68,7 @@ export default function HomePage() {
 
       <section className="section">
         <div className="flex items-center justify-between gap-4">
-          <SectionTitle index="02" delay={SECTION_DELAY.thinking}>
+          <SectionTitle index="03" delay={SECTION_DELAY.thinking}>
             Thinking
           </SectionTitle>
           <Link href={ROUTES.thinking} className="enter text-muted-foreground transition-colors hover:text-foreground">
@@ -71,7 +85,7 @@ export default function HomePage() {
       </section>
 
       <section className="section">
-        <SectionTitle index="03" delay={SECTION_DELAY.now}>
+        <SectionTitle index="04" delay={SECTION_DELAY.now}>
           Now
         </SectionTitle>
         <p className="page-introduction mt-4">{now}</p>

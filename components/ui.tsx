@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import type { Post, Project, Section } from '~/lib/content'
 import { asset } from '~/lib/asset'
+import type { Experience, Post, Project, Section, SkillGroup } from '~/lib/content'
 import { thinkingPath, workPath } from '~/lib/routes'
 import { enterDelay } from '~/lib/ui'
 
@@ -87,6 +87,72 @@ export function Prose({ sections }: { sections: Section[] }) {
             </ol>
           )}
         </section>
+      ))}
+    </div>
+  )
+}
+
+/** Bulleted list used inside a timeline entry. */
+function TimelineBullets({ label, items }: { label?: string; items: string[] }) {
+  return (
+    <>
+      {label && <p className="mt-4 font-mono text-xs text-muted-foreground uppercase">{label}</p>}
+      <ul className="page-introduction mt-2 flex list-disc flex-col gap-1 pl-5 marker:text-muted-foreground">
+        {items.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+    </>
+  )
+}
+
+/** Vertical timeline of professional projects; "detailed" adds the summary, features and responsibilities. */
+export function ExperienceTimeline({ items, detailed = false }: { items: Experience[]; detailed?: boolean }) {
+  return (
+    <ol className="timeline">
+      {items.map((item) => (
+        <li key={item.title} className="timeline-item">
+          <span className="timeline-node" aria-hidden />
+          <p className="font-mono text-xs tracking-[0.02em] text-muted-foreground">{item.period}</p>
+          <p className="mt-2 flex flex-wrap items-baseline gap-x-3">
+            <span className="font-medium text-foreground font-mono uppercase">{item.title}</span>
+            <span className="font-mono text-xs tracking-[0.02em] text-muted-foreground">{item.role}</span>
+          </p>
+          <ul className="mt-2 flex flex-wrap gap-1.5">
+            {item.stack.map((skill) => (
+              <li key={skill} className="skill-chip">
+                {skill}
+              </li>
+            ))}
+          </ul>
+          {detailed && (
+            <>
+              <p className="page-introduction mt-4">{item.summary}</p>
+              <TimelineBullets label="What I built" items={item.features} />
+              <TimelineBullets label="Responsibilities" items={item.duties} />
+            </>
+          )}
+        </li>
+      ))}
+    </ol>
+  )
+}
+
+/** Skills as bordered mono chips, grouped under small labels. */
+export function SkillGroups({ groups }: { groups: SkillGroup[] }) {
+  return (
+    <div className="mt-4 flex flex-col gap-6">
+      {groups.map(({ group, items }) => (
+        <div key={group}>
+          <p className="mb-3 font-mono text-[0.6875rem] tracking-[0.08em] text-muted-foreground uppercase">{group}</p>
+          <ul className="flex flex-wrap gap-2">
+            {items.map((item) => (
+              <li key={item} className="skill-chip">
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
       ))}
     </div>
   )

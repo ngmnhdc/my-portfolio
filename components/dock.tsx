@@ -3,7 +3,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
-import { useEffect, useRef } from 'react'
+import { useEffect } from 'react'
 import { asset } from '~/lib/asset'
 import { ROUTES } from '~/lib/routes'
 import { DOCK_AVATAR_SIZE } from '~/lib/ui'
@@ -26,38 +26,29 @@ const ITEMS: DockEntry[] = [
   { href: ROUTES.resume, label: 'Resume', goKey: 'r', icon: ResumeIcon },
 ]
 
-/** Tooltip showing an item's label and its "G then key" shortcut. */
+/** Tooltip showing an item's label and its single-key shortcut. */
 function DockTip({ label, goKey }: { label: string; goKey: string }) {
   return (
     <span className="dock-tip" aria-hidden>
       <span>{label}</span>
       <span className="dock-tip-keys">
-        <kbd className="dock-tip-key">G</kbd>
         <kbd className="dock-tip-key">{goKey.toUpperCase()}</kbd>
       </span>
     </span>
   )
 }
 
-/** Binds "G then <key>" keyboard shortcuts to dock navigation. */
+/** Binds single-key shortcuts (H, W, T, A, R) to dock navigation. */
 function useGoShortcuts() {
   const router = useRouter()
-  const armed = useRef<number | null>(null)
 
   useEffect(() => {
     const routes = new Map([HOME, ...ITEMS].map((entry) => [entry.goKey, entry.href]))
     const onKey = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement
       if (event.metaKey || event.ctrlKey || event.altKey || target.closest('input, textarea, [contenteditable]')) return
-      const key = event.key.toLowerCase()
-      if (armed.current !== null) {
-        window.clearTimeout(armed.current)
-        armed.current = null
-        const href = routes.get(key)
-        if (href) router.push(href)
-      } else if (key === 'g') {
-        armed.current = window.setTimeout(() => (armed.current = null), 1000)
-      }
+      const href = routes.get(event.key.toLowerCase())
+      if (href) router.push(href)
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -79,7 +70,7 @@ export function Dock() {
         href={HOME.href}
         className="dock-item"
         data-active={isActive(HOME.href) || undefined}
-        aria-label="Home, G then H"
+        aria-label={`${HOME.label}, ${HOME.goKey.toUpperCase()}`}
         aria-current={isActive(HOME.href) ? 'page' : undefined}
       >
         <span className="dock-avatar">
@@ -94,7 +85,7 @@ export function Dock() {
           href={href}
           className="dock-item"
           data-active={isActive(href) || undefined}
-          aria-label={`${label}, G then ${goKey.toUpperCase()}`}
+          aria-label={`${label}, ${goKey.toUpperCase()}`}
           aria-current={isActive(href) ? 'page' : undefined}
         >
           {Icon && <Icon />}
@@ -102,7 +93,7 @@ export function Dock() {
         </Link>
       ))}
       <span className="dock-rule" aria-hidden />
-      <button type="button" className="dock-item" aria-label="Toggle light / dark mode" onClick={toggleTheme}>
+      <button type="button" className="dock-item hover:cursor-pointer" aria-label="Toggle light / dark mode" onClick={toggleTheme}>
         <span className="theme-icon-light">
           <SunIcon />
         </span>

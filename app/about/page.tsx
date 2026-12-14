@@ -1,13 +1,13 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { ContactForm } from '~/components/contact-form'
-import { PageHeader, SectionTitle } from '~/components/ui'
+import { PageHeader, SectionTitle, SkillGroups } from '~/components/ui'
 import { asset } from '~/lib/asset'
-import { convictions, education, profile, skills, socials } from '~/lib/content'
+import { convictions, education, highlights, profile, skills, socials } from '~/lib/content'
 
 export const metadata: Metadata = { title: 'About' }
 
-/** About: headshot, bio, education, skills, convictions and contact form. */
+/** About: headshot, bio, highlights, education, skills, convictions and contact form. */
 export default function AboutPage() {
   return (
     <>
@@ -28,7 +28,18 @@ export default function AboutPage() {
       </div>
 
       <section className="section">
-        <SectionTitle index="01">Education</SectionTitle>
+        <SectionTitle index="01">Highlights</SectionTitle>
+        <ul className="mt-4">
+          {highlights.map((item) => (
+            <li key={item} className="hairline-top page-introduction py-3">
+              {item}
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="section">
+        <SectionTitle index="02">Education</SectionTitle>
         <ul className="mt-4">
           {education.map((item) => (
             <li key={item.school} className="hairline-top py-3">
@@ -37,26 +48,18 @@ export default function AboutPage() {
                 <span className="shrink-0 text-muted-foreground">{item.period}</span>
               </div>
               <p className="text-muted-foreground">{item.degree}</p>
-              <p className="page-introduction mt-1">{item.note}</p>
             </li>
           ))}
         </ul>
       </section>
 
       <section className="section">
-        <SectionTitle index="02">Skills</SectionTitle>
-        <dl className="mt-4">
-          {skills.map((group) => (
-            <div key={group.group} className="hairline-top flex flex-col gap-1 py-3 sm:flex-row sm:gap-6">
-              <dt className="w-44 shrink-0 text-muted-foreground">{group.group}</dt>
-              <dd>{group.items.join(', ')}</dd>
-            </div>
-          ))}
-        </dl>
+        <SectionTitle index="03">Skills</SectionTitle>
+        <SkillGroups groups={skills} />
       </section>
 
       <section className="section">
-        <SectionTitle index="03">Convictions</SectionTitle>
+        <SectionTitle index="04">Convictions</SectionTitle>
         <ul className="mt-4">
           {convictions.map((item) => (
             <li key={item.title} className="hairline-top py-3">
@@ -68,7 +71,7 @@ export default function AboutPage() {
       </section>
 
       <section className="section">
-        <SectionTitle index="04">Contact</SectionTitle>
+        <SectionTitle index="05">Contact</SectionTitle>
         <dl className="spec-plate mt-4">
           <div>
             <dt>Email</dt>

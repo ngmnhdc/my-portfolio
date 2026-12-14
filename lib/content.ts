@@ -29,6 +29,23 @@ export interface Post {
   sections: Section[]
 }
 
+/** A professional project: what it was, what I built and what I was responsible for. */
+export interface Experience {
+  title: string
+  role: string
+  period: string
+  summary: string
+  features: string[]
+  duties: string[]
+  stack: string[]
+}
+
+/** A named group of skills. */
+export interface SkillGroup {
+  group: string
+  items: string[]
+}
+
 /** A labelled external link. */
 export interface SocialLink {
   label: string
@@ -38,12 +55,12 @@ export interface SocialLink {
 export const profile = {
   name: 'Nguyễn Thái Minh Đức',
   handle: 'ngmnhdc',
-  role: 'Frontend developer & UI designer',
-  eyebrow: 'Open to junior frontend roles',
+  role: 'Frontend Developer',
+  eyebrow: 'Frontend developer · 4 years of experience',
   headline: 'Clean interfaces, built with care.',
   bio: [
-    "I'm a final-year Information Technology student at the University of Information Technology (VNU-HCM). I build websites that feel modern, stay readable and work on every screen.",
-    'My focus is frontend development and UI design: turning a rough idea into a layout people can use without thinking about it.',
+    'Frontend developer with 4 years of experience building responsive, high-performance web apps in Angular and React.',
+    'I have shipped a sports social network, a real estate CRM, a travel marketplace and an enterprise asset system, and I care most about clean component architecture, UI/UX and performance.',
   ],
   email: 'ngmnhdc@gmail.com',
   phoneMasked: '(+84) *** ** ** **',
@@ -59,22 +76,110 @@ export const socials: SocialLink[] = [
   { label: 'Instagram', href: 'https://instagram.com/ngmnhdc' },
 ]
 
-export const now = 'Finishing my degree while sharpening my React skills and learning how designers and developers can hand work off with less friction.'
+export const now = 'Building the frontend of a sports social platform in Angular: a live newsfeed, real-time chat, livestreams and an ads system.'
+
+/** Short career highlights shown on About and Resume. */
+export const highlights = [
+  'Component-based UIs in Angular and React, written in TypeScript.',
+  'RESTful API integration and state management, with cross-browser compatibility.',
+  'Responsive, user-friendly interfaces tuned for performance.',
+  'Agile and Scrum delivery alongside backend, UI/UX, QA and product teams.',
+  'UI/UX best practices and R&D on new technologies.',
+]
 
 export const education = [
   {
     school: 'University of Information Technology, VNU-HCM',
-    degree: 'Bachelor Degree in Information Technology',
+    degree: 'Bachelor of Information Technology',
     period: '2018 - 2022',
-    note: 'Web development, software engineering and UI design coursework.',
   },
 ]
 
-export const skills: { group: string; items: string[] }[] = [
-  { group: 'Languages', items: ['HTML', 'CSS / SCSS', 'JavaScript'] },
-  { group: 'Frameworks & libraries', items: ['React', 'Bootstrap', 'jQuery', 'Material UI'] },
-  { group: 'Design', items: ['UI design', 'Responsive layout', 'Visual hierarchy'] },
-  { group: 'Tools', items: ['Git & GitHub', 'EmailJS', 'GitHub Pages'] },
+export const skills: SkillGroup[] = [
+  { group: 'Programming', items: ['JavaScript', 'TypeScript'] },
+  { group: 'Frontend', items: ['HTML5', 'CSS3'] },
+  { group: 'Frameworks & UI', items: ['Angular', 'React', 'Next.js', 'Bootstrap', 'Tailwind CSS', 'PrimeNG / PrimeReact'] },
+  { group: 'OS & tools', items: ['Linux', 'Windows', 'Visual Studio', 'VS Code', 'GitHub', 'GitLab', 'Figma', 'Jira', 'Confluence'] },
+]
+
+/** Professional projects, newest first. */
+export const experience: Experience[] = [
+  {
+    title: 'Sports Social Platform',
+    role: 'Frontend Developer',
+    period: 'Aug 2025 - Now',
+    summary: 'A sports-focused social network that connects fans with professional athletes.',
+    features: [
+      'Newsfeed with post creation and live match scores',
+      'Comments, shares and reactions',
+      'Subscriptions, friend management and user profiles',
+      'Real-time chat and livestreams',
+      'Advertisement management system',
+    ],
+    duties: [
+      'Built and maintained responsive, reusable and scalable Angular components.',
+      'Integrated the frontend with APIs and handled data management and error scenarios.',
+      'Reviewed code for quality, consistency and maintainability.',
+      'Diagnosed and fixed technical issues to improve performance and stability.',
+    ],
+    stack: ['Angular', 'TypeScript', 'PrimeNG', 'Tailwind CSS', 'Micro Frontend'],
+  },
+  {
+    title: 'CRM Platform',
+    role: 'Frontend Developer',
+    period: 'Jun 2024 - Aug 2025',
+    summary: 'A CRM for a real estate company to manage customers, properties, leads and sales activity.',
+    features: [
+      'Property listings and property information management',
+      'Sales pipeline and opportunity tracking',
+      'Customer interaction and communication history',
+      'User roles and permissions',
+      'Reports and dashboards for business performance',
+    ],
+    duties: [
+      'Implemented and extended features for customers, leads, projects and sales.',
+      'Worked with the team on smooth API integration.',
+      'Took part in code reviews and technical discussions, proposing frontend approaches.',
+      'Fixed bugs and optimized performance in existing features.',
+    ],
+    stack: ['Angular', 'TypeScript', 'PrimeNG'],
+  },
+  {
+    title: 'Social Travel Network',
+    role: 'Frontend Developer',
+    period: 'Aug 2023 - Jun 2024',
+    summary: 'An e-commerce and social platform for car rental, tours, hotels, flights and online shopping.',
+    features: [
+      'Car rental, tour, hotel and other booking services',
+      'Management modules for agencies',
+      'Posts, comments and livestream selling',
+      'Admin web system for users, agencies, products, bookings and content',
+    ],
+    duties: [
+      'Built features for travel services and tour bookings.',
+      'Developed modules that let agencies manage products, services and bookings.',
+      'Collaborated with backend developers, UI/UX designers, QA and product teams.',
+      'Contributed to solution design and frontend implementation approaches.',
+    ],
+    stack: ['Angular', 'TypeScript', 'PrimeNG', 'Tailwind CSS', 'Leaflet Map'],
+  },
+  {
+    title: 'Enterprise Asset Management',
+    role: 'Frontend Developer, UI/UX Designer',
+    period: 'Feb 2023 - Aug 2023',
+    summary: 'A web-based system to manage and monitor organizational assets.',
+    features: [
+      'Asset creation, tracking, updates and lifecycle management',
+      'System configuration for flexible business requirements',
+      'Asset structure and design visualization',
+    ],
+    duties: [
+      'Built the Asset Management module and reusable, responsive React components.',
+      'Translated business requirements from stakeholders into frontend solutions.',
+      'Helped design and improve the user experience and UI workflows.',
+    ],
+    stack: ['ReactJS', 'JavaScript', 'PrimeReact'],
+  },
 ]
 
 export const convictions = [
