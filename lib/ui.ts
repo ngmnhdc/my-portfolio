@@ -17,3 +17,6 @@ export const LIST_STAGGER = 50
 export function enterDelay(ms: number): CSSProperties {
   return { '--enter-delay': `${ms}ms` } as CSSProperties
 }
+
+/** Temporarily hides the Thinking section on Home and its dock link; the pages and content stay in place. */
+export const SHOW_THINKING = false

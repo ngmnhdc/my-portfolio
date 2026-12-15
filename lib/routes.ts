@@ -2,6 +2,7 @@
 export const ROUTES = {
   home: '/',
   work: '/work',
+  experience: '/experience',
   thinking: '/thinking',
   about: '/about',
   resume: '/resume',

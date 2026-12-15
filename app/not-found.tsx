@@ -1,16 +1,6 @@
-import Link from 'next/link'
-import { ROUTES } from '~/lib/routes'
+import { NotFoundView } from '~/components/views/not-found-view'
 
-/** 404 page. */
+/** 404 route. */
 export default function NotFound() {
-  return (
-    <div className="enter pt-16">
-      <p className="page-eyebrow">404</p>
-      <h1 className="mt-3 text-[1.75rem] font-semibold tracking-[-0.03em]">Page not found</h1>
-      <p className="page-introduction mt-3">That page does not exist or has moved.</p>
-      <Link href={ROUTES.home} className="mt-6 inline-block underline decoration-dotted underline-offset-4">
-        Back home
-      </Link>
-    </div>
-  )
+  return <NotFoundView />
 }

@@ -8,7 +8,7 @@ const nextConfig = {
   assetPrefix: isPages ? '/my-portfolio/' : '',
   images: { unoptimized: true },
   trailingSlash: true,
-  devIndicators: false, // hide the floating Next.js dev badge
+  devIndicators: false,
   env: { NEXT_PUBLIC_BASE_PATH: isPages ? '/my-portfolio' : '' },
 }
 

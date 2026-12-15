@@ -1,0 +1,349 @@
+{
+  "dock": {
+    "nav": "Điều hướng chính",
+    "home": "Trang chủ",
+    "experience": "Kinh nghiệm",
+    "thinking": "Bài viết",
+    "about": "Giới thiệu",
+    "resume": "CV",
+    "toggleTheme": "Chuyển giao diện sáng / tối",
+    "switchToEn": "Chuyển sang tiếng Anh",
+    "switchToVi": "Chuyển sang tiếng Việt"
+  },
+  "home": {
+    "experience": "Kinh nghiệm",
+    "fullResume": "Xem CV đầy đủ",
+    "selectedWork": "Dự án nổi bật",
+    "viewAll": "Xem tất cả",
+    "thinking": "Bài viết",
+    "now": "Hiện tại"
+  },
+  "experience": {
+    "eyebrow": "Kinh nghiệm",
+    "title": "Kinh nghiệm làm việc",
+    "intro": "Các dự án tôi đã tham gia, những gì tôi xây dựng và phần việc tôi phụ trách."
+  },
+  "work": {
+    "eyebrow": "Dự án",
+    "title": "Dự án tiêu biểu",
+    "intro": "Các website tôi đã thiết kế và xây dựng, từ landing page đến một cửa hàng đầy đủ."
+  },
+  "thinking": {
+    "eyebrow": "Bài viết",
+    "title": "Ghi chép & bài viết",
+    "intro": "Những bài viết ngắn về điều tôi xây dựng và học được trên đường đi."
+  },
+  "project": {
+    "back": "← Dự án",
+    "no": "STT",
+    "date": "Thời gian",
+    "stack": "Công nghệ",
+    "preview": "Xem trước {title}",
+    "visit": "Xem trang trực tiếp ↗"
+  },
+  "post": {
+    "back": "← Bài viết",
+    "date": "Ngày",
+    "sections": "Số mục"
+  },
+  "about": {
+    "eyebrow": "Giới thiệu",
+    "title": "Thiết kế bằng con mắt của lập trình viên.",
+    "highlights": "Điểm nổi bật",
+    "education": "Học vấn",
+    "skills": "Kỹ năng",
+    "contact": "Liên hệ",
+    "email": "Email",
+    "phone": "Điện thoại",
+    "basedIn": "Nơi ở",
+    "basedInValue": "Phường Cầu Kiệu, TP. Hồ Chí Minh"
+  },
+  "resume": {
+    "eyebrow": "CV",
+    "download": "Tải CV (PDF)",
+    "summary": "Tóm tắt",
+    "technicalSkills": "Kỹ năng chuyên môn",
+    "experience": "Kinh nghiệm",
+    "education": "Học vấn",
+    "personalProjects": "Dự án cá nhân",
+    "whatIBuilt": "Những gì tôi xây dựng",
+    "responsibilities": "Trách nhiệm"
+  },
+  "contact": {
+    "name": "Tên",
+    "email": "Email",
+    "message": "Lời nhắn",
+    "namePlaceholder": "Tên của bạn",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Bạn muốn trao đổi về điều gì?",
+    "send": "Gửi lời nhắn",
+    "sending": "Đang gửi…",
+    "success": "Đã gửi lời nhắn. Cảm ơn bạn!",
+    "error": "Không thể gửi lời nhắn. Vui lòng thử lại.",
+    "errors": {
+      "nameRequired": "Vui lòng nhập tên của bạn.",
+      "emailRequired": "Vui lòng nhập email của bạn.",
+      "emailInvalid": "Vui lòng nhập email hợp lệ.",
+      "messageRequired": "Vui lòng để lại lời nhắn.",
+      "messageTooShort": "Lời nhắn phải có ít nhất 10 ký tự."
+    }
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Không tìm thấy trang",
+    "text": "Trang này không tồn tại hoặc đã được di chuyển.",
+    "home": "Về trang chủ"
+  },
+  "skills": {
+    "programming": "Lập trình",
+    "frontend": "Frontend",
+    "frameworksUi": "Framework & UI",
+    "osTools": "Hệ điều hành & công cụ"
+  },
+  "content": {
+    "profile": {
+      "eyebrow": "Lập trình viên Frontend · 4 năm kinh nghiệm",
+      "role": "Lập trình viên Frontend",
+      "headline": "Giao diện gọn gàng, làm bằng sự tỉ mỉ.",
+      "bio": [
+        "Lập trình viên Frontend với 4 năm kinh nghiệm xây dựng các ứng dụng web responsive, hiệu năng cao bằng Angular và React.",
+        "Tôi đã triển khai mạng xã hội thể thao, CRM bất động sản, nền tảng du lịch và hệ thống quản lý tài sản doanh nghiệp, và đặc biệt chú trọng kiến trúc component sạch, UI/UX và hiệu năng."
+      ],
+      "location": "Phường Cầu Kiệu, TP. Hồ Chí Minh, Việt Nam"
+    },
+    "now": "Đang xây dựng frontend cho một nền tảng mạng xã hội thể thao bằng Angular: bảng tin trực tiếp, chat thời gian thực, livestream và hệ thống quảng cáo.",
+    "highlights": [
+      "Xây dựng giao diện theo component với Angular và React, viết bằng TypeScript.",
+      "Tích hợp RESTful API và quản lý state, đảm bảo tương thích đa trình duyệt.",
+      "Giao diện responsive, thân thiện với người dùng và được tối ưu hiệu năng.",
+      "Làm việc theo Agile và Scrum cùng đội backend, UI/UX, QA và sản phẩm.",
+      "Áp dụng các nguyên tắc UI/UX tốt nhất và nghiên cứu công nghệ mới (R&D)."
+    ],
+    "education": {
+      "uit": {
+        "school": "Trường Đại học Công nghệ Thông tin, ĐHQG-HCM",
+        "degree": "Cử nhân Công nghệ Thông tin"
+      }
+    },
+    "convictions": [
+      {
+        "title": "Rõ ràng hơn là khéo léo.",
+        "text": "Nếu một bố cục cần phải giải thích, thì nó cần được làm lại."
+      },
+      {
+        "title": "Làm trọn vẹn mọi thứ.",
+        "text": "Một trang chỉ hoàn thành khi xử lý được trạng thái tải, lỗi, trống và màn hình nhỏ, không chỉ trường hợp suôn sẻ."
+      },
+      {
+        "title": "Học hỏi công khai.",
+        "text": "Mỗi dự án là cơ hội để thử một điều tôi chưa từng làm."
+      }
+    ],
+    "experience": {
+      "sports-social": {
+        "title": "Nền tảng mạng xã hội thể thao",
+        "role": "Lập trình viên Frontend",
+        "period": "08/2025 - Nay",
+        "summary": "Mạng xã hội chuyên về thể thao, kết nối người hâm mộ với các vận động viên chuyên nghiệp.",
+        "features": [
+          "Bảng tin với đăng bài và tỉ số trận đấu trực tiếp",
+          "Bình luận, chia sẻ và cảm xúc",
+          "Đăng ký theo dõi, quản lý bạn bè và hồ sơ người dùng",
+          "Chat thời gian thực và livestream",
+          "Hệ thống quản lý quảng cáo"
+        ],
+        "duties": [
+          "Xây dựng và bảo trì các component Angular responsive, tái sử dụng và dễ mở rộng.",
+          "Tích hợp frontend với API, xử lý dữ liệu và các tình huống lỗi.",
+          "Review code để đảm bảo chất lượng, tính nhất quán và khả năng bảo trì.",
+          "Phân tích và khắc phục sự cố kỹ thuật để cải thiện hiệu năng và độ ổn định."
+        ]
+      },
+      "crm": {
+        "title": "Nền tảng CRM",
+        "role": "Lập trình viên Frontend",
+        "period": "06/2024 - 08/2025",
+        "summary": "CRM cho công ty bất động sản để quản lý khách hàng, bất động sản, khách tiềm năng và hoạt động bán hàng.",
+        "features": [
+          "Danh sách bất động sản và quản lý thông tin bất động sản",
+          "Quy trình bán hàng và theo dõi cơ hội",
+          "Lịch sử tương tác và liên lạc với khách hàng",
+          "Phân quyền và vai trò người dùng",
+          "Báo cáo và dashboard theo dõi hiệu quả kinh doanh"
+        ],
+        "duties": [
+          "Triển khai và mở rộng các tính năng về khách hàng, khách tiềm năng, dự án và bán hàng.",
+          "Phối hợp cùng đội để tích hợp API trơn tru.",
+          "Tham gia review code và thảo luận kỹ thuật, đề xuất hướng tiếp cận cho frontend.",
+          "Sửa lỗi và tối ưu hiệu năng cho các tính năng hiện có."
+        ]
+      },
+      "social-travel": {
+        "title": "Mạng xã hội du lịch",
+        "role": "Lập trình viên Frontend",
+        "period": "08/2023 - 06/2024",
+        "summary": "Nền tảng thương mại điện tử kết hợp mạng xã hội cho thuê xe, tour, khách sạn, vé máy bay và mua sắm trực tuyến.",
+        "features": [
+          "Các dịch vụ thuê xe, tour, khách sạn và nhiều dịch vụ đặt chỗ khác",
+          "Các module quản lý dành cho đại lý",
+          "Bài viết, bình luận và livestream bán hàng",
+          "Hệ thống quản trị web cho người dùng, đại lý, sản phẩm, đặt chỗ và nội dung"
+        ],
+        "duties": [
+          "Xây dựng tính năng cho dịch vụ du lịch và đặt tour.",
+          "Phát triển các module giúp đại lý quản lý sản phẩm, dịch vụ và đơn đặt.",
+          "Phối hợp với lập trình viên backend, UI/UX designer, QA và đội sản phẩm.",
+          "Tham gia thiết kế giải pháp và đề xuất hướng triển khai frontend."
+        ]
+      },
+      "eam": {
+        "title": "Quản lý tài sản doanh nghiệp",
+        "role": "Lập trình viên Frontend, UI/UX Designer",
+        "period": "02/2023 - 08/2023",
+        "summary": "Hệ thống web để quản lý và giám sát tài sản của tổ chức.",
+        "features": [
+          "Tạo, theo dõi, cập nhật và quản lý vòng đời tài sản",
+          "Cấu hình hệ thống linh hoạt theo yêu cầu nghiệp vụ",
+          "Trực quan hóa cấu trúc và thiết kế tài sản"
+        ],
+        "duties": [
+          "Xây dựng module Quản lý tài sản cùng các component React tái sử dụng, responsive.",
+          "Chuyển yêu cầu nghiệp vụ từ các bên liên quan thành giải pháp frontend.",
+          "Góp phần thiết kế và cải thiện trải nghiệm người dùng và luồng giao diện."
+        ]
+      }
+    },
+    "projects": {
+      "burger-home": {
+        "title": "Burger Home",
+        "category": "Landing page",
+        "summary": "Landing page cho một nhà hàng burger, đặt thực đơn và câu chuyện thương hiệu lên hàng đầu.",
+        "sections": [
+          {
+            "title": "Tổng quan",
+            "paragraphs": [
+              "Burger Home là website một trang cho nhà hàng. Trang giới thiệu quán, trưng bày sản phẩm và giúp khách dễ dàng liên hệ.",
+              "Đây là dự án đầu tiên tôi xây dựng hoàn toàn bằng React và SCSS, nên tôi dùng nó để luyện cách tổ chức component và viết style ở quy mô lớn hơn."
+            ]
+          },
+          {
+            "title": "Cách tiếp cận",
+            "paragraphs": ["Tôi chia trang thành các phần nhỏ, tái sử dụng được và gom mọi quyết định về khoảng cách, màu sắc vào các biến SCSS dùng chung."],
+            "steps": [
+              { "title": "Cấu trúc", "text": "Hero, thực đơn, giới thiệu và liên hệ, mỗi phần là một component riêng." },
+              { "title": "Giao diện", "text": "Biến và mixin SCSS cho màu sắc, kiểu chữ và breakpoint." },
+              { "title": "Responsive", "text": "Bố cục ưu tiên mobile, mở rộng dần lên desktop." }
+            ]
+          },
+          {
+            "title": "Nhìn lại",
+            "paragraphs": [
+              "Làm việc với component giúp phần giao diện lặp lại chỉ cần sửa ở một nơi, và nó đã thay đổi cách tôi lên kế hoạch cho mọi dự án sau này."
+            ]
+          }
+        ]
+      },
+      "shopee-clone": {
+        "title": "Shopee Clone",
+        "category": "Sao chép giao diện",
+        "summary": "Bản tái hiện tỉ mỉ giao diện cửa hàng Shopee để tìm hiểu cách một giao diện thương mại điện tử lớn được xây dựng.",
+        "sections": [
+          {
+            "title": "Tổng quan",
+            "paragraphs": [
+              "Tôi dựng lại giao diện cửa hàng Shopee để hiểu cách một giao diện dày đặc, nhiều sản phẩm được tổ chức.",
+              "Mục tiêu là sự chính xác: khớp bố cục, khoảng cách và thứ bậc thay vì sáng tạo thứ mới."
+            ]
+          },
+          {
+            "title": "Cách tiếp cận",
+            "paragraphs": ["Tôi nghiên cứu trang gốc, chia thành các khối tái sử dụng và dựng lại từng khối bằng lưới Bootstrap cùng CSS tùy chỉnh."],
+            "steps": [
+              { "title": "Nghiên cứu", "text": "Phác họa header, danh mục, lưới sản phẩm và footer." },
+              { "title": "Xây dựng", "text": "Lưới Bootstrap cho bố cục, CSS tùy chỉnh cho chi tiết." },
+              { "title": "So sánh", "text": "Đối chiếu khoảng cách và kiểu chữ với bản gốc." }
+            ]
+          },
+          {
+            "title": "Nhìn lại",
+            "paragraphs": ["Sao chép một sản phẩm thật cho tôi thấy khoảng cách và thứ bậc được chăm chút kỹ giữ cho một trang đông đúc gọn gàng đến mức nào."]
+          }
+        ]
+      },
+      "minimal-closet": {
+        "title": "The Minimal Closet",
+        "category": "Thương mại điện tử",
+        "summary": "Cửa hàng trực tuyến cho một thương hiệu quần áo, thiết kế để sản phẩm luôn là tâm điểm.",
+        "sections": [
+          {
+            "title": "Tổng quan",
+            "paragraphs": [
+              "The Minimal Closet là website thương mại điện tử cho một thương hiệu quần áo. Bố cục cố ý tối giản để hình ảnh sản phẩm tự bán hàng."
+            ]
+          },
+          {
+            "title": "Cách tiếp cận",
+            "paragraphs": ["Bảng màu tiết chế, nhiều khoảng trắng và thẻ sản phẩm đơn giản. jQuery xử lý các phần tương tác."],
+            "steps": [
+              { "title": "Bố cục", "text": "Danh sách sản phẩm dạng lưới với thứ bậc rõ ràng." },
+              { "title": "Tương tác", "text": "Các hiệu ứng jQuery nhỏ cho điều hướng và xem sản phẩm." }
+            ]
+          },
+          {
+            "title": "Nhìn lại",
+            "paragraphs": ["Đây là bố cục cửa hàng hoàn chỉnh đầu tiên của tôi. Nó dạy tôi rằng bớt đi thường khó hơn, và tốt hơn, việc thêm vào."]
+          }
+        ]
+      },
+      "portfolio": {
+        "title": "Portfolio này",
+        "category": "Website cá nhân",
+        "summary": "Portfolio của tôi, được xây dựng lại từ ứng dụng React thành một site Next.js tĩnh, nhanh.",
+        "sections": [
+          {
+            "title": "Tổng quan",
+            "paragraphs": [
+              "Portfolio đầu tiên của tôi là một site Create React App. Phiên bản này giữ nguyên nội dung nhưng chuyển sang Next.js, mô hình nội dung có kiểu và thiết kế biên tập điềm tĩnh hơn."
+            ]
+          },
+          {
+            "title": "Cách tiếp cận",
+            "paragraphs": ["Nội dung nằm trong dữ liệu có kiểu, các trang được xuất tĩnh, và form liên hệ kiểm tra từng trường trước khi gửi."],
+            "steps": [
+              { "title": "Nội dung", "text": "Dự án, bài viết và dữ liệu CV nằm trong một module có kiểu." },
+              { "title": "Thiết kế", "text": "Phong cách giấy và đường kẻ mảnh với giao diện sáng và tối." },
+              { "title": "Triển khai", "text": "Xuất tĩnh và triển khai lên GitHub Pages." }
+            ]
+          },
+          {
+            "title": "Nhìn lại",
+            "paragraphs": ["Tách nội dung khỏi bố cục giúp site dễ mở rộng và giữ nhất quán hơn nhiều."]
+          }
+        ]
+      }
+    },
+    "posts": {
+      "rebuilding-my-portfolio": {
+        "title": "Xây dựng lại portfolio của tôi",
+        "summary": "Vì sao tôi chuyển từ Create React App sang Next.js, và những gì đã thay đổi.",
+        "sections": [
+          {
+            "title": "Vì sao xây dựng lại",
+            "paragraphs": [
+              "Portfolio đầu tiên của tôi hoàn thành được nhiệm vụ, nhưng chỉ là một trang cuộn dài với nội dung lẫn vào bố cục.",
+              "Tôi muốn có các trang riêng cho dự án, bài viết, giới thiệu và CV, cùng một cấu trúc có thể mở rộng mà không phải viết lại."
+            ]
+          },
+          {
+            "title": "Điều đã thay đổi",
+            "paragraphs": ["Nội dung giờ nằm trong dữ liệu có kiểu, mỗi dự án có trang riêng, và thiết kế điềm đạm hơn để tác phẩm nổi bật."]
+          },
+          {
+            "title": "Tiếp theo",
+            "paragraphs": ["Thêm nhiều case study hơn, và viết về những gì tôi học được trong quá trình xây dựng."]
+          }
+        ]
+      }
+    }
+  }
+}

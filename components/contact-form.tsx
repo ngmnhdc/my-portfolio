@@ -1,5 +1,6 @@
 'use client'
 
+import { useTranslations } from 'next-intl'
 import { useRef, useState } from 'react'
 import { sendContactEmail } from '~/lib/email'
 import { type ContactErrors, type ContactValues, validateContact } from '~/lib/validate'
@@ -16,6 +17,7 @@ const FIELD =
 
 /** Contact form with field-level validation, loading state and result toast. */
 export function ContactForm() {
+  const t = useTranslations('contact')
   const formRef = useRef<HTMLFormElement>(null)
   const [values, setValues] = useState<ContactValues>(INITIAL)
   const [errors, setErrors] = useState<ContactErrors>({})
@@ -40,9 +42,9 @@ export function ContactForm() {
     try {
       await sendContactEmail(formRef.current)
       setValues(INITIAL)
-      setToast({ kind: 'success', text: 'Message sent. Thank you!' })
+      setToast({ kind: 'success', text: t('success') })
     } catch {
-      setToast({ kind: 'error', text: 'Could not send your message. Please try again.' })
+      setToast({ kind: 'error', text: t('error') })
     } finally {
       setLoading(false)
     }
@@ -53,12 +55,12 @@ export function ContactForm() {
   return (
     <form ref={formRef} onSubmit={handleSubmit} noValidate className="flex flex-col gap-4">
       <label htmlFor="name" className="text-muted-foreground">
-        Name
+        {t('name')}
         <input
           id="name"
           name="name"
           className={FIELD}
-          placeholder="Your name"
+          placeholder={t('namePlaceholder')}
           value={values.name}
           onChange={handleChange}
           aria-invalid={Boolean(errors.name)}
@@ -66,17 +68,17 @@ export function ContactForm() {
       </label>
       {errors.name && (
         <span role="alert" className="-mt-3 text-xs text-[var(--signal)]">
-          {errors.name}
+          {t(`errors.${errors.name}`)}
         </span>
       )}
       <label htmlFor="email" className="text-muted-foreground">
-        Email
+        {t('email')}
         <input
           id="email"
           name="email"
           type="email"
           className={FIELD}
-          placeholder="you@example.com"
+          placeholder={t('emailPlaceholder')}
           value={values.email}
           onChange={handleChange}
           aria-invalid={Boolean(errors.email)}
@@ -84,17 +86,17 @@ export function ContactForm() {
       </label>
       {errors.email && (
         <span role="alert" className="-mt-3 text-xs text-[var(--signal)]">
-          {errors.email}
+          {t(`errors.${errors.email}`)}
         </span>
       )}
       <label htmlFor="message" className="text-muted-foreground">
-        Message
+        {t('message')}
         <textarea
           id="message"
           name="message"
           rows={4}
           className={FIELD}
-          placeholder="What would you like to talk about?"
+          placeholder={t('messagePlaceholder')}
           value={values.message}
           onChange={handleChange}
           aria-invalid={Boolean(errors.message)}
@@ -102,7 +104,7 @@ export function ContactForm() {
       </label>
       {errors.message && (
         <span role="alert" className="-mt-3 text-xs text-[var(--signal)]">
-          {errors.message}
+          {t(`errors.${errors.message}`)}
         </span>
       )}
       <button
@@ -110,7 +112,7 @@ export function ContactForm() {
         disabled={loading || invalid}
         className="w-fit rounded-full bg-foreground px-4 py-2 text-background transition-opacity active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-40"
       >
-        {loading ? 'Sending…' : 'Send message'}
+        {loading ? t('sending') : t('send')}
       </button>
       {toast && (
         <p role="status" className="rounded-md bg-card px-3 py-2 shadow-[0_0_0_1px_var(--border)]">

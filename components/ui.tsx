@@ -1,6 +1,9 @@
-import Image from 'next/image'
+'use client'
+
+import { useTranslations } from 'next-intl'
 import Link from 'next/link'
-import { asset } from '~/lib/asset'
+import { StarIcon } from '~/components/icons'
+import { PrintImage } from '~/components/print-image'
 import type { Experience, Post, Project, Section, SkillGroup } from '~/lib/content'
 import { thinkingPath, workPath } from '~/lib/routes'
 import { enterDelay } from '~/lib/ui'
@@ -34,7 +37,7 @@ export function ProjectRow({ project }: { project: Project }) {
   return (
     <Link href={workPath(project.slug)} className="blog-row hairline-top group">
       <span className="print-thumb">
-        <Image src={asset(project.image)} alt="" width={128} height={88} />
+        <PrintImage src={project.image} width={128} height={88} className="h-full w-full rounded-[1px]" />
       </span>
       <span className="min-w-0 shrink">
         <span className="block truncate text-xs text-muted-foreground">
@@ -53,7 +56,7 @@ export function PostRow({ post }: { post: Post }) {
   return (
     <Link href={thinkingPath(post.slug)} className="blog-row hairline-top group">
       <span className="print-thumb">
-        <Image src={asset(post.cover)} alt="" width={128} height={88} />
+        <PrintImage src={post.cover} width={128} height={88} className="h-full w-full rounded-[1px]" />
       </span>
       <span className="blog-row-title">{post.title}</span>
       <span className="blog-row-leader" aria-hidden />
@@ -108,11 +111,15 @@ function TimelineBullets({ label, items }: { label?: string; items: string[] }) 
 
 /** Vertical timeline of professional projects; "detailed" adds the summary, features and responsibilities. */
 export function ExperienceTimeline({ items, detailed = false }: { items: Experience[]; detailed?: boolean }) {
+  const t = useTranslations('resume')
+
   return (
     <ol className="timeline">
       {items.map((item) => (
         <li key={item.title} className="timeline-item">
-          <span className="timeline-node" aria-hidden />
+          <span className="timeline-star" aria-hidden>
+            <StarIcon />
+          </span>
           <p className="font-mono text-xs tracking-[0.02em] text-muted-foreground">{item.period}</p>
           <p className="mt-2 flex flex-wrap items-baseline gap-x-3">
             <span className="font-medium text-foreground font-mono uppercase">{item.title}</span>
@@ -128,8 +135,8 @@ export function ExperienceTimeline({ items, detailed = false }: { items: Experie
           {detailed && (
             <>
               <p className="page-introduction mt-4">{item.summary}</p>
-              <TimelineBullets label="What I built" items={item.features} />
-              <TimelineBullets label="Responsibilities" items={item.duties} />
+              <TimelineBullets label={t('whatIBuilt')} items={item.features} />
+              <TimelineBullets label={t('responsibilities')} items={item.duties} />
             </>
           )}
         </li>
