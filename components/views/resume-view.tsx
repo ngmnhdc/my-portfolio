@@ -31,7 +31,7 @@ export function ResumeView() {
         <p className="page-introduction mt-4">{profile.bio.join(' ')}</p>
         <ul className="mt-4">
           {highlights.map((item) => (
-            <li key={item} className="hairline-top page-introduction flex items-center gap-3 py-3">
+            <li key={item} className="hairline-top page-introduction flex gap-3 py-3">
               <span className="item-star mt-0.5 size-3.5" aria-hidden>
                 <StarIcon />
               </span>
