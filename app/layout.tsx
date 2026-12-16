@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 import { Dock } from '~/components/dock'
 import { Footer } from '~/components/footer'
 import { LocaleProvider } from '~/components/locale-provider'
+import { PageReveal } from '~/components/page-reveal'
 import { ThemeProvider } from '~/components/theme'
 import { profileData } from '~/lib/content'
 import { LOCALE_SCRIPT } from '~/lib/i18n/config'
@@ -34,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <span className="column-guide-v" />
             </div>
             <main className="site-column flex-1 pt-6">
-              <div className="section-rule pt-10">{children}</div>
+              <PageReveal className="section-rule pt-10">{children}</PageReveal>
             </main>
             <Footer />
             <Dock />
