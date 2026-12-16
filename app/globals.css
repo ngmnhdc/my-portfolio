@@ -191,7 +191,7 @@
   --gray-10: #464542;
   --gray-11: #32302e;
   --gray-12: #1e1d1b;
-  --selection-highlight: #efe34594;
+  --selection-highlight: #8ec37494;
   --signal: #d55c13;
   --background: white;
   --foreground: var(--gray-12);
@@ -231,7 +231,7 @@
   --gray-10: #dad7d2;
   --gray-11: #eae8e3;
   --gray-12: #faf8f4;
-  --selection-highlight: #cbc24a47;
+  --selection-highlight: #81d58447;
   --signal: #f0772d;
   --hover: color-mix(in oklab, var(--foreground) 8%, transparent);
   --shadow-color: rgb(255 255 255 / 0.06);
