@@ -12,7 +12,7 @@ import { useContent } from '~/lib/i18n/content'
 /** About: headshot, bio, highlights, education, skills, convictions and contact form. */
 export function AboutView() {
   const t = useTranslations('about')
-  const { profile, highlights, education, skills, convictions } = useContent()
+  const { profile, highlights, education, skills } = useContent()
 
   return (
     <>
