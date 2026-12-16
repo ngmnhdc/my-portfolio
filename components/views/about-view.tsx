@@ -2,7 +2,7 @@
 
 import { useTranslations } from 'next-intl'
 // import Image from 'next/image' // used by the About photo, currently commented out below
-import { SOCIAL_ICONS } from '~/components/icons'
+import { SOCIAL_ICONS, StarIcon } from '~/components/icons'
 import { PageTitle } from '~/components/page-title'
 import { PageHeader, SectionTitle, SkillGroups } from '~/components/ui'
 // import { asset } from '~/lib/asset' // used by the About photo, currently commented out below
@@ -38,8 +38,11 @@ export function AboutView() {
         <SectionTitle index="01">{t('highlights')}</SectionTitle>
         <ul className="mt-4">
           {highlights.map((item) => (
-            <li key={item} className="hairline-top page-introduction py-3">
-              {item}
+            <li key={item} className="hairline-top page-introduction flex gap-3 py-3">
+              <span className="item-star mt-0.5 size-3.5" aria-hidden>
+                <StarIcon />
+              </span>
+              <span>{item}</span>
             </li>
           ))}
         </ul>

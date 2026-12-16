@@ -15,6 +15,159 @@
   --radius-lg: var(--radius);
 }
 
+/*
+ * Typography scale: three roles × five sizes, used as text-{heading|title|body}-{xs|sm|md|lg|xl}
+ * (each sets font-size, line-height and, for headings and titles, tracking). Add a weight suffix to set it in the
+ * same class (text-body-md-semibold), or pair with font-regular, font-medium, font-semibold or font-bold.
+ */
+@theme {
+  --font-weight-regular: 400;
+
+  --text-heading-xs: 1.125rem;
+  --text-heading-xs--line-height: 1.35;
+  --text-heading-xs--letter-spacing: -0.02em;
+  --text-heading-sm: 1.25rem;
+  --text-heading-sm--line-height: 1.3;
+  --text-heading-sm--letter-spacing: -0.025em;
+  --text-heading-md: 1.5rem;
+  --text-heading-md--line-height: 1.3;
+  --text-heading-md--letter-spacing: -0.025em;
+  --text-heading-lg: 1.75rem;
+  --text-heading-lg--line-height: 1.25;
+  --text-heading-lg--letter-spacing: -0.03em;
+  --text-heading-xl: 2.25rem;
+  --text-heading-xl--line-height: 1.2;
+  --text-heading-xl--letter-spacing: -0.035em;
+
+  --text-title-xs: 0.8125rem;
+  --text-title-xs--line-height: 1.4;
+  --text-title-xs--letter-spacing: -0.011em;
+  --text-title-sm: 0.875rem;
+  --text-title-sm--line-height: 1.4;
+  --text-title-sm--letter-spacing: -0.011em;
+  --text-title-md: 0.9375rem;
+  --text-title-md--line-height: 1.4;
+  --text-title-md--letter-spacing: -0.011em;
+  --text-title-lg: 1rem;
+  --text-title-lg--line-height: 1.4;
+  --text-title-lg--letter-spacing: -0.011em;
+  --text-title-xl: 1.125rem;
+  --text-title-xl--line-height: 1.4;
+  --text-title-xl--letter-spacing: -0.011em;
+
+  --text-body-xs: 0.625rem;
+  --text-body-xs--line-height: 1.5;
+  --text-body-sm: 0.6875rem;
+  --text-body-sm--line-height: 1.5;
+  --text-body-md: 0.75rem;
+  --text-body-md--line-height: 1.5;
+  --text-body-lg: 0.8125rem;
+  --text-body-lg--line-height: 1.5;
+  --text-body-xl: 0.875rem;
+  --text-body-xl--line-height: 1.5;
+}
+
+/* Size + weight in one class: text-{role}-{size}-{regular|medium|semibold|bold}, e.g. text-body-md-semibold. */
+@utility text-heading-xs-* {
+  font-size: var(--text-heading-xs);
+  line-height: var(--tw-leading, var(--text-heading-xs--line-height));
+  letter-spacing: var(--tw-tracking, var(--text-heading-xs--letter-spacing));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-heading-sm-* {
+  font-size: var(--text-heading-sm);
+  line-height: var(--tw-leading, var(--text-heading-sm--line-height));
+  letter-spacing: var(--tw-tracking, var(--text-heading-sm--letter-spacing));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-heading-md-* {
+  font-size: var(--text-heading-md);
+  line-height: var(--tw-leading, var(--text-heading-md--line-height));
+  letter-spacing: var(--tw-tracking, var(--text-heading-md--letter-spacing));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-heading-lg-* {
+  font-size: var(--text-heading-lg);
+  line-height: var(--tw-leading, var(--text-heading-lg--line-height));
+  letter-spacing: var(--tw-tracking, var(--text-heading-lg--letter-spacing));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-heading-xl-* {
+  font-size: var(--text-heading-xl);
+  line-height: var(--tw-leading, var(--text-heading-xl--line-height));
+  letter-spacing: var(--tw-tracking, var(--text-heading-xl--letter-spacing));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-title-xs-* {
+  font-size: var(--text-title-xs);
+  line-height: var(--tw-leading, var(--text-title-xs--line-height));
+  letter-spacing: var(--tw-tracking, var(--text-title-xs--letter-spacing));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-title-sm-* {
+  font-size: var(--text-title-sm);
+  line-height: var(--tw-leading, var(--text-title-sm--line-height));
+  letter-spacing: var(--tw-tracking, var(--text-title-sm--letter-spacing));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-title-md-* {
+  font-size: var(--text-title-md);
+  line-height: var(--tw-leading, var(--text-title-md--line-height));
+  letter-spacing: var(--tw-tracking, var(--text-title-md--letter-spacing));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-title-lg-* {
+  font-size: var(--text-title-lg);
+  line-height: var(--tw-leading, var(--text-title-lg--line-height));
+  letter-spacing: var(--tw-tracking, var(--text-title-lg--letter-spacing));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-title-xl-* {
+  font-size: var(--text-title-xl);
+  line-height: var(--tw-leading, var(--text-title-xl--line-height));
+  letter-spacing: var(--tw-tracking, var(--text-title-xl--letter-spacing));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-body-xs-* {
+  font-size: var(--text-body-xs);
+  line-height: var(--tw-leading, var(--text-body-xs--line-height));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-body-sm-* {
+  font-size: var(--text-body-sm);
+  line-height: var(--tw-leading, var(--text-body-sm--line-height));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-body-md-* {
+  font-size: var(--text-body-md);
+  line-height: var(--tw-leading, var(--text-body-md--line-height));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-body-lg-* {
+  font-size: var(--text-body-lg);
+  line-height: var(--tw-leading, var(--text-body-lg--line-height));
+  font-weight: --value(--font-weight-*);
+}
+
+@utility text-body-xl-* {
+  font-size: var(--text-body-xl);
+  line-height: var(--tw-leading, var(--text-body-xl--line-height));
+  font-weight: --value(--font-weight-*);
+}
+
 /* Tokens ported from cali.so (warm "paper" gray scale, single orange signal). */
 :root {
   --radius: 0.625rem;
@@ -94,10 +247,10 @@ html.dark {
 }
 
 body {
+  @apply text-body-md;
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-mono);
-  font-size: 0.75rem; /* 12px default for any text that does not set its own size */
   letter-spacing: 0;
   -webkit-font-smoothing: antialiased;
 }
@@ -202,14 +355,14 @@ body {
 }
 
 .page-introduction {
+  @apply text-body-md;
   color: var(--gray-10);
-  font-size: 0.75rem;
   line-height: 1.7;
 }
 
 .page-eyebrow {
+  @apply text-body-md;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -221,17 +374,17 @@ body {
 
 /* Numbered section heading: boxed index, boxed hatch square, mono label. */
 .section-tag {
+  @apply text-body-md-regular;
   display: flex;
   align-items: center;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted-foreground);
 }
 
 .section-tag-index {
+  @apply text-body-sm;
   display: inline-grid;
   place-items: center;
   min-width: 1.5rem;
@@ -240,7 +393,6 @@ body {
   border: var(--border-hairline) solid var(--gray-6);
   border-right: none;
   color: var(--gray-9);
-  font-size: 0.6875rem;
   letter-spacing: 0.04em;
 }
 
@@ -287,16 +439,16 @@ body {
 }
 
 .spec-plate dt {
+  @apply text-body-sm;
   color: color-mix(in oklab, var(--muted-foreground) 72%, transparent);
-  font-size: 0.6875rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .spec-plate dd {
+  @apply text-body-lg;
   margin: 0.1875rem 0 0;
   color: var(--gray-9);
-  font-size: 0.8125rem;
   letter-spacing: 0.02em;
 }
 
@@ -325,7 +477,7 @@ body {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  padding: 0.5625rem 0;
+  padding: 1rem 0;
 }
 
 /* Thumbnail: paper-framed, halftone-dithered "print" that develops on hover. */
@@ -374,22 +526,22 @@ body {
 
 .print-img:hover::after,
 .blog-row:hover .print-img::after,
-.dock-item:hover .print-img::after {
+.dock-item:hover .print-img::after,
+.dock-item[data-active] .print-img::after {
   opacity: 0;
 }
 
 .print-img:hover img,
 .blog-row:hover .print-img img,
-.dock-item:hover .print-img img {
+.dock-item:hover .print-img img,
+.dock-item[data-active] .print-img img {
   filter: none;
 }
 
 .blog-row-title {
+  @apply text-title-md-regular;
   min-width: 0;
   overflow: hidden;
-  font-size: 0.9375rem;
-  font-weight: 400;
-  letter-spacing: -0.011em;
   text-overflow: ellipsis;
   white-space: nowrap;
   color: var(--foreground);
@@ -403,8 +555,8 @@ body {
 }
 
 .blog-row-date {
+  @apply text-body-lg;
   flex: none;
-  font-size: 0.8125rem;
   color: var(--muted-foreground);
   font-variant-numeric: tabular-nums;
 }
@@ -412,7 +564,7 @@ body {
 /* ── Dock: fixed bottom-centre pill ── */
 .dock {
   position: fixed;
-  bottom: 16px;
+  bottom: 8px;
   left: 50%;
   z-index: var(--z-nav);
   display: flex;
@@ -425,6 +577,12 @@ body {
   box-shadow:
     0 0 0 var(--border-hairline) var(--gray-4),
     0 8px 30px rgb(0 0 0 / 0.1);
+}
+
+@media (min-width: 40rem) {
+  .dock {
+    bottom: 16px;
+  }
 }
 
 .dark .dock {
@@ -506,6 +664,7 @@ body {
 }
 
 .dock-tip {
+  @apply text-body-md;
   position: absolute;
   bottom: calc(100% + 0.75rem);
   left: 50%;
@@ -520,7 +679,6 @@ body {
   box-shadow:
     0 0 0 var(--border-hairline) var(--border),
     0 4px 8px rgb(0 0 0 / 0.04);
-  font-size: 0.75rem;
   color: var(--foreground);
   opacity: 0;
   pointer-events: none;
@@ -536,6 +694,7 @@ body {
 }
 
 .dock-tip-key {
+  @apply text-body-xs;
   display: inline-grid;
   place-items: center;
   min-width: 1.125rem;
@@ -543,7 +702,6 @@ body {
   border-radius: 3px;
   background: var(--gray-3);
   font-family: var(--font-mono);
-  font-size: 0.625rem;
   color: var(--gray-10);
 }
 
@@ -554,9 +712,9 @@ body {
 
 /* ── Footer ── */
 .footer-label {
+  @apply text-body-sm;
   margin-bottom: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted-foreground);
@@ -587,8 +745,8 @@ body {
 }
 
 .footer-braille {
+  @apply text-title-lg;
   margin-top: 0.5rem;
-  font-size: 1rem;
   letter-spacing: 0.1em;
   color: var(--gray-7);
 }
@@ -623,8 +781,8 @@ body {
 
 /* ── Long-form prose (case studies, posts) ── */
 .prose {
+  @apply text-body-md;
   color: var(--gray-10);
-  font-size: 0.75rem;
   line-height: 1.72;
   counter-reset: h2;
 }
@@ -634,17 +792,15 @@ body {
 }
 
 .prose h2 {
+  @apply text-heading-xs-semibold;
   margin-top: 2.5em;
   color: var(--gray-12);
-  font-size: 1.125rem;
-  line-height: 1.35;
-  font-weight: 600;
-  letter-spacing: -0.02em;
   text-wrap: balance;
   counter-increment: h2;
 }
 
 .prose h2::before {
+  @apply text-body-sm;
   content: counter(h2, decimal-leading-zero);
   display: block;
   width: fit-content;
@@ -653,7 +809,6 @@ body {
   border: var(--border-hairline) solid var(--border);
   border-radius: 2px;
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
   letter-spacing: 0.08em;
   color: var(--muted-foreground);
 }
@@ -717,13 +872,26 @@ body {
   height: 0.875rem;
 }
 
+/* Inline four-pointed star marking highlights and skill chips; size it with a size-* utility. */
+.item-star {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  color: var(--gray-7);
+}
+
+.item-star svg {
+  width: 100%;
+  height: 100%;
+}
+
 /* Skill chip: bordered mono tag; hover strengthens text, border and background. */
 .skill-chip {
+  @apply text-body-md;
   padding: 0.25rem 0.5rem;
   border: var(--border-hairline) solid var(--border);
   border-radius: 4px;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
   letter-spacing: 0.02em;
   color: var(--muted-foreground);
   transition:

@@ -108,7 +108,7 @@ export function Dock() {
       ))}
       <span className="dock-rule" aria-hidden />
       <button type="button" className="dock-item hover:cursor-pointer" aria-label={switchLabel} onClick={() => setLocale(nextLocale)}>
-        <span className="font-mono text-[0.6875rem] tracking-[0.04em]">{nextLocale.toUpperCase()}</span>
+        <span className="font-mono text-body-sm tracking-[0.04em]">{nextLocale.toUpperCase()}</span>
         <DockTip label={switchLabel} />
       </button>
       <button type="button" className="dock-item hover:cursor-pointer" aria-label={t('toggleTheme')} onClick={toggleTheme}>

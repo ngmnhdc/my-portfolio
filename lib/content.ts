@@ -108,7 +108,6 @@ export interface ExperienceData {
 }
 
 export const profileData = {
-  name: 'Nguyễn Thái Minh Đức',
   handle: 'ngmnhdc',
   email: 'ngmnhdc@gmail.com',
   phoneMasked: '(+84) *** ** ** **',
@@ -131,7 +130,7 @@ export const skillGroupsData = [
   { id: 'programming', items: ['JavaScript', 'TypeScript', 'C / C++'] },
   { id: 'frontend', items: ['HTML5', 'CSS3'] },
   { id: 'frameworksUi', items: ['Angular', 'React', 'Next.js', 'Bootstrap', 'Tailwind CSS', 'PrimeNG / PrimeReact'] },
-  { id: 'osTools', items: ['Windows', 'VS Code / Visual Studio', 'GitHub / GitLab', 'Figma', 'Jira', 'Confluence'] },
+  { id: 'osTools', items: ['Windows / MacOS', 'VS Code / Visual Studio', 'GitHub / GitLab', 'Figma', 'Jira', 'Confluence'] },
 ]
 
 /** Professional projects, newest first; copy is translated under `content.experience.<id>`. */

@@ -102,21 +102,23 @@
   },
   "content": {
     "profile": {
-      "eyebrow": "Lập trình viên Frontend · 4 năm kinh nghiệm",
+      "name": "Nguyễn Thái Minh Đức",
+      "eyebrow": "Lập trình viên Frontend · 5 năm kinh nghiệm",
       "role": "Lập trình viên Frontend",
-      "headline": "Giao diện gọn gàng, làm bằng sự tỉ mỉ.",
+      "headline": "Nguyễn Thái Minh Đức",
       "bio": [
-        "Lập trình viên Frontend với 4 năm kinh nghiệm xây dựng các ứng dụng web responsive, hiệu năng cao bằng Angular và React.",
+        "Lập trình viên Frontend với 5 năm kinh nghiệm xây dựng các ứng dụng web responsive, hiệu năng cao bằng Angular và React.",
         "Tôi đã triển khai mạng xã hội thể thao, CRM bất động sản, nền tảng du lịch và hệ thống quản lý tài sản doanh nghiệp, và đặc biệt chú trọng kiến trúc component sạch, UI/UX và hiệu năng."
       ],
       "location": "Phường Cầu Kiệu, TP. Hồ Chí Minh, Việt Nam"
     },
     "now": "Đang xây dựng frontend cho một nền tảng mạng xã hội thể thao bằng Angular: bảng tin trực tiếp, chat thời gian thực, livestream và hệ thống quảng cáo.",
     "highlights": [
-      "Xây dựng giao diện theo component với Angular và React, viết bằng TypeScript.",
-      "Tích hợp RESTful API và quản lý state, đảm bảo tương thích đa trình duyệt.",
-      "Giao diện responsive, thân thiện với người dùng và được tối ưu hiệu năng.",
-      "Làm việc theo Agile và Scrum cùng đội backend, UI/UX, QA và sản phẩm.",
+      "Nắm vững Angular, React và TypeScript, xây dựng giao diện theo component.",
+      "Có kinh nghiệm với HTML5, CSS3, Tailwind CSS và PrimeNG, chuyển thiết kế Figma thành giao diện responsive, tương thích đa trình duyệt.",
+      "Có kinh nghiệm xử lý đầy đủ các trạng thái UI, reactive form có validation, tích hợp RESTful API và quản lý state.",
+      "Quen thuộc với kiến trúc Micro-frontend, tối ưu hiệu năng, unit test và quy trình làm việc với Git.",
+      "Làm việc theo Agile và Scrum.",
       "Áp dụng các nguyên tắc UI/UX tốt nhất và nghiên cứu công nghệ mới (R&D)."
     ],
     "education": {
@@ -125,20 +127,6 @@
         "degree": "Cử nhân Công nghệ Thông tin"
       }
     },
-    "convictions": [
-      {
-        "title": "Rõ ràng hơn là khéo léo.",
-        "text": "Nếu một bố cục cần phải giải thích, thì nó cần được làm lại."
-      },
-      {
-        "title": "Làm trọn vẹn mọi thứ.",
-        "text": "Một trang chỉ hoàn thành khi xử lý được trạng thái tải, lỗi, trống và màn hình nhỏ, không chỉ trường hợp suôn sẻ."
-      },
-      {
-        "title": "Học hỏi công khai.",
-        "text": "Mỗi dự án là cơ hội để thử một điều tôi chưa từng làm."
-      }
-    ],
     "experience": {
       "sports-social": {
         "title": "Nền tảng mạng xã hội thể thao",
@@ -146,11 +134,15 @@
         "period": "08/2025 - Nay",
         "summary": "Mạng xã hội chuyên về thể thao, kết nối người hâm mộ với các vận động viên chuyên nghiệp.",
         "features": [
-          "Bảng tin với đăng bài và tỉ số trận đấu trực tiếp",
+          "Bảng tin với tỉ số trận đấu trực tiếp, cùng tính năng đăng bài có soạn thảo rich-text và tải lên media",
           "Bình luận, chia sẻ và cảm xúc",
           "Đăng ký theo dõi, quản lý bạn bè và hồ sơ người dùng",
-          "Chat thời gian thực và livestream",
-          "Hệ thống quản lý quảng cáo"
+          "Chat thời gian thực",
+          "Livestream, với các màn hình lịch phát sóng, cài đặt trận đấu và thiết lập stream key xây dựng từ thiết kế Figma",
+          "Hệ thống quảng cáo: cổng thương hiệu với thiết lập hồ sơ thương hiệu và quy trình tạo quảng cáo nhiều bước có validate form",
+          "Dashboard AGC với bảng dữ liệu, bộ lọc và tích hợp API",
+          "Trang dành cho khách (guest) responsive, hiển thị trong webview của ứng dụng di động",
+          "Email HTML responsive, phối hợp với đội backend để xác định dữ liệu cho template"
         ],
         "duties": [
           "Xây dựng và bảo trì các component Angular responsive, tái sử dụng và dễ mở rộng.",

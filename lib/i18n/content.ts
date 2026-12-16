@@ -1,8 +1,7 @@
-import { useMemo } from 'react'
 import { useMessages } from 'next-intl'
-import type en from '~/messages/en.json'
+import { useMemo } from 'react'
 import {
-  type Conviction,
+  // type Conviction,
   type Education,
   type Experience,
   type Post,
@@ -17,6 +16,7 @@ import {
   projectData,
   skillGroupsData,
 } from '~/lib/content'
+import type en from '~/messages/en.json'
 
 /** Shape of a messages file, taken from the English one. */
 export type Messages = typeof en
@@ -28,7 +28,7 @@ export interface Content {
   highlights: string[]
   education: Education[]
   skills: SkillGroup[]
-  convictions: Conviction[]
+  // convictions: Conviction[]
   experience: Experience[]
   projects: Project[]
   posts: Post[]
@@ -53,7 +53,7 @@ export function buildContent(messages: Messages): Content {
     highlights: content.highlights,
     education: educationData.map(({ id, period }) => ({ ...educationCopy[id], period })),
     skills: skillGroupsData.map(({ id, items }) => ({ group: skillLabels[id], items })),
-    convictions: content.convictions,
+    // convictions: content.convictions,
     experience: experienceData.map(({ id, stack }) => ({ ...experienceCopy[id], stack })),
     projects: projectData.map((data) => ({ ...data, ...projectCopy[data.slug] })),
     posts: postData.map((data) => ({ ...data, ...postCopy[data.slug] })),

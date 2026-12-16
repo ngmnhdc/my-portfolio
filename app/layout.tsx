@@ -5,15 +5,14 @@ import { Footer } from '~/components/footer'
 import { LocaleProvider } from '~/components/locale-provider'
 import { PageReveal } from '~/components/page-reveal'
 import { ThemeProvider } from '~/components/theme'
-import { profileData } from '~/lib/content'
 import { LOCALE_SCRIPT } from '~/lib/i18n/config'
 import en from '~/messages/en.json'
 import { THEME_SCRIPT } from '~/lib/theme'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: { default: profileData.name + ' | ' + en.content.profile.role, template: '%s — ' + profileData.name },
-  description: 'Portfolio of ' + profileData.name + ', a frontend developer in Ho Chi Minh City.',
+  title: { default: en.content.profile.name + ' | ' + en.content.profile.role, template: '%s — ' + en.content.profile.name },
+  description: 'Portfolio of ' + en.content.profile.name + ', a frontend developer in Ho Chi Minh City.',
 }
 
 /** Root layout: theme, ambient background, dock and footer. */

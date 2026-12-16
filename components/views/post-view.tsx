@@ -20,7 +20,7 @@ export function PostView({ slug }: { slug: string }) {
         {t('back')}
       </Link>
       <header className="enter mt-8">
-        <h1 className="text-[1.75rem] font-semibold leading-tight tracking-[-0.03em]">{post.title}</h1>
+        <h1 className="text-heading-lg-semibold">{post.title}</h1>
         <p className="page-introduction mt-3">{post.summary}</p>
       </header>
       <dl className="spec-plate mt-8">
