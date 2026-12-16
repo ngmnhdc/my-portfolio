@@ -116,3 +116,19 @@ export const InstagramIcon = () => (
     <path d="M17.5 6.5h.01" />
   </svg>
 )
+
+/** Icon for each entry in `socials`, keyed by its label. */
+export const SOCIAL_ICONS: Record<string, () => React.JSX.Element> = {
+  GitHub: GitHubIcon,
+  LinkedIn: LinkedInIcon,
+  Dribbble: DribbbleIcon,
+  Facebook: FacebookIcon,
+  Instagram: InstagramIcon,
+}
+
+/** Four-pointed star (sparkle), used as the marker of each experience entry. */
+export const StarIcon = () => (
+  <svg {...base} fill="currentColor" stroke="none">
+    <path d="M9 1c.6 4.6 3.4 7.4 8 8-4.6.6-7.4 3.4-8 8-.6-4.6-3.4-7.4-8-8 4.6-.6 7.4-3.4 8-8z" />
+  </svg>
+)

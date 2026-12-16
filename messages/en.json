@@ -1,0 +1,345 @@
+{
+  "dock": {
+    "nav": "Main navigation",
+    "home": "Home",
+    "experience": "Experience",
+    "thinking": "Thinking",
+    "about": "About",
+    "resume": "Resume",
+    "toggleTheme": "Toggle light / dark mode",
+    "switchToEn": "Switch to English",
+    "switchToVi": "Switch to Vietnamese"
+  },
+  "home": {
+    "experience": "Experience",
+    "fullResume": "Full resume",
+    "selectedWork": "Selected work",
+    "viewAll": "View all",
+    "thinking": "Thinking",
+    "now": "Now"
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "Professional experience",
+    "intro": "Projects I have worked on, what I built and what I was responsible for."
+  },
+  "work": {
+    "eyebrow": "Work",
+    "title": "Selected projects",
+    "intro": "Websites I have designed and built, from landing pages to a full storefront."
+  },
+  "thinking": {
+    "eyebrow": "Thinking",
+    "title": "Notes & writing",
+    "intro": "Short pieces on what I build and what I learn along the way."
+  },
+  "project": {
+    "back": "← Work",
+    "no": "No.",
+    "date": "Date",
+    "stack": "Stack",
+    "preview": "{title} preview",
+    "visit": "Visit the live site ↗"
+  },
+  "post": {
+    "back": "← Thinking",
+    "date": "Date",
+    "sections": "Sections"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Designing with a developer's eye.",
+    "highlights": "Highlights",
+    "education": "Education",
+    "skills": "Skills",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "basedIn": "Based in",
+    "basedInValue": "Cau Kieu Ward, Ho Chi Minh City"
+  },
+  "resume": {
+    "eyebrow": "Resume",
+    "download": "Download CV (PDF)",
+    "summary": "Summary",
+    "technicalSkills": "Technical skills",
+    "experience": "Experience",
+    "education": "Education",
+    "personalProjects": "Personal projects",
+    "whatIBuilt": "What I built",
+    "responsibilities": "Responsibilities"
+  },
+  "contact": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "What would you like to talk about?",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Message sent. Thank you!",
+    "error": "Could not send your message. Please try again.",
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "emailRequired": "Please enter your email.",
+      "emailInvalid": "Please enter a valid email.",
+      "messageRequired": "Please leave a message.",
+      "messageTooShort": "Message must be at least 10 characters."
+    }
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Page not found",
+    "text": "That page does not exist or has moved.",
+    "home": "Back home"
+  },
+  "skills": {
+    "programming": "Programming",
+    "frontend": "Frontend",
+    "frameworksUi": "Frameworks & UI",
+    "osTools": "OS & tools"
+  },
+  "content": {
+    "profile": {
+      "eyebrow": "Frontend developer · 4 years of experience",
+      "role": "Frontend Developer",
+      "headline": "Clean interfaces, built with care.",
+      "bio": [
+        "Frontend developer with 4 years of experience building responsive, high-performance web apps in Angular and React.",
+        "I have shipped a sports social network, a real estate CRM, a travel marketplace and an enterprise asset system, and I care most about clean component architecture, UI/UX and performance."
+      ],
+      "location": "Cau Kieu Ward, Ho Chi Minh City, Vietnam"
+    },
+    "now": "Building the frontend of a sports social platform in Angular: a live newsfeed, real-time chat, livestreams and an ads system.",
+    "highlights": [
+      "Component-based UIs in Angular and React, written in TypeScript.",
+      "RESTful API integration and state management, with cross-browser compatibility.",
+      "Responsive, user-friendly interfaces tuned for performance.",
+      "Agile and Scrum delivery alongside backend, UI/UX, QA and product teams.",
+      "UI/UX best practices and R&D on new technologies."
+    ],
+    "education": {
+      "uit": {
+        "school": "University of Information Technology, VNU-HCM",
+        "degree": "Bachelor of Information Technology"
+      }
+    },
+    "convictions": [
+      {
+        "title": "Clarity beats cleverness.",
+        "text": "If a layout needs explaining, it needs another pass."
+      },
+      {
+        "title": "Build the whole thing.",
+        "text": "A page is finished when it handles loading, errors, empty states and small screens, not just the happy path."
+      },
+      {
+        "title": "Keep learning in public.",
+        "text": "Every project is a chance to try one thing I have not done before."
+      }
+    ],
+    "experience": {
+      "sports-social": {
+        "title": "Sports Social Platform",
+        "role": "Frontend Developer",
+        "period": "Aug 2025 - Now",
+        "summary": "A sports-focused social network that connects fans with professional athletes.",
+        "features": [
+          "Newsfeed with post creation and live match scores",
+          "Comments, shares and reactions",
+          "Subscriptions, friend management and user profiles",
+          "Real-time chat and livestreams",
+          "Advertisement management system"
+        ],
+        "duties": [
+          "Built and maintained responsive, reusable and scalable Angular components.",
+          "Integrated the frontend with APIs and handled data management and error scenarios.",
+          "Reviewed code for quality, consistency and maintainability.",
+          "Diagnosed and fixed technical issues to improve performance and stability."
+        ]
+      },
+      "crm": {
+        "title": "CRM Platform",
+        "role": "Frontend Developer",
+        "period": "Jun 2024 - Aug 2025",
+        "summary": "A CRM for a real estate company to manage customers, properties, leads and sales activity.",
+        "features": [
+          "Property listings and property information management",
+          "Sales pipeline and opportunity tracking",
+          "Customer interaction and communication history",
+          "User roles and permissions",
+          "Reports and dashboards for business performance"
+        ],
+        "duties": [
+          "Implemented and extended features for customers, leads, projects and sales.",
+          "Worked with the team on smooth API integration.",
+          "Took part in code reviews and technical discussions, proposing frontend approaches.",
+          "Fixed bugs and optimized performance in existing features."
+        ]
+      },
+      "social-travel": {
+        "title": "Social Travel Network",
+        "role": "Frontend Developer",
+        "period": "Aug 2023 - Jun 2024",
+        "summary": "An e-commerce and social platform for car rental, tours, hotels, flights and online shopping.",
+        "features": [
+          "Car rental, tour, hotel and other booking services",
+          "Management modules for agencies",
+          "Posts, comments and livestream selling",
+          "Admin web system for users, agencies, products, bookings and content"
+        ],
+        "duties": [
+          "Built features for travel services and tour bookings.",
+          "Developed modules that let agencies manage products, services and bookings.",
+          "Collaborated with backend developers, UI/UX designers, QA and product teams.",
+          "Contributed to solution design and frontend implementation approaches."
+        ]
+      },
+      "eam": {
+        "title": "Enterprise Asset Management",
+        "role": "Frontend Developer, UI/UX Designer",
+        "period": "Feb 2023 - Aug 2023",
+        "summary": "A web-based system to manage and monitor organizational assets.",
+        "features": [
+          "Asset creation, tracking, updates and lifecycle management",
+          "System configuration for flexible business requirements",
+          "Asset structure and design visualization"
+        ],
+        "duties": [
+          "Built the Asset Management module and reusable, responsive React components.",
+          "Translated business requirements from stakeholders into frontend solutions.",
+          "Helped design and improve the user experience and UI workflows."
+        ]
+      }
+    },
+    "projects": {
+      "burger-home": {
+        "title": "Burger Home",
+        "category": "Landing page",
+        "summary": "A landing page for a burger restaurant that puts the menu and the story first.",
+        "sections": [
+          {
+            "title": "Overview",
+            "paragraphs": [
+              "Burger Home is a single-page site for a restaurant. It introduces the place, shows the products and makes it easy to get in touch.",
+              "It was my first project built fully in React with SCSS, so I used it to practise component structure and styling at scale."
+            ]
+          },
+          {
+            "title": "Approach",
+            "paragraphs": ["I split the page into small, reusable sections and kept all spacing and colour decisions in shared SCSS variables."],
+            "steps": [
+              { "title": "Structure", "text": "Hero, menu, about and contact, each as its own component." },
+              { "title": "Style", "text": "SCSS variables and mixins for colour, type and breakpoints." },
+              { "title": "Responsive", "text": "Mobile-first layout that scales up to desktop." }
+            ]
+          },
+          {
+            "title": "Reflection",
+            "paragraphs": ["Working with components made repeated UI easy to change in one place, and it changed how I plan every project since."]
+          }
+        ]
+      },
+      "shopee-clone": {
+        "title": "Shopee Clone",
+        "category": "UI replication",
+        "summary": "A pixel-careful recreation of the Shopee storefront to learn how a large e-commerce UI is built.",
+        "sections": [
+          {
+            "title": "Overview",
+            "paragraphs": [
+              "I rebuilt the Shopee storefront UI to understand how a dense, product-heavy interface is organised.",
+              "The goal was accuracy: matching layout, spacing and hierarchy rather than inventing something new."
+            ]
+          },
+          {
+            "title": "Approach",
+            "paragraphs": ["I studied the original page, broke it into reusable blocks and recreated each one with the Bootstrap grid plus custom CSS."],
+            "steps": [
+              { "title": "Study", "text": "Mapped header, categories, product grid and footer." },
+              { "title": "Build", "text": "Bootstrap grid for layout, custom CSS for details." },
+              { "title": "Compare", "text": "Checked spacing and type against the original." }
+            ]
+          },
+          {
+            "title": "Reflection",
+            "paragraphs": ["Copying a real product taught me how much careful spacing and hierarchy hold a busy page together."]
+          }
+        ]
+      },
+      "minimal-closet": {
+        "title": "The Minimal Closet",
+        "category": "E-commerce",
+        "summary": "An online store for a clothing brand, designed to keep the products in focus.",
+        "sections": [
+          {
+            "title": "Overview",
+            "paragraphs": ["The Minimal Closet is an e-commerce site for a clothing brand. The layout is deliberately quiet so photography does the selling."]
+          },
+          {
+            "title": "Approach",
+            "paragraphs": ["A restrained palette, generous whitespace and simple product cards. jQuery handled the interactive parts."],
+            "steps": [
+              { "title": "Layout", "text": "Grid-based product listing with clear hierarchy." },
+              { "title": "Interaction", "text": "Small jQuery behaviours for navigation and product views." }
+            ]
+          },
+          {
+            "title": "Reflection",
+            "paragraphs": ["This was my first full store layout. It taught me that removing elements is often harder, and better, than adding them."]
+          }
+        ]
+      },
+      "portfolio": {
+        "title": "This Portfolio",
+        "category": "Personal site",
+        "summary": "My portfolio, rebuilt from a React app into a fast, static Next.js site.",
+        "sections": [
+          {
+            "title": "Overview",
+            "paragraphs": [
+              "My first portfolio was a Create React App site. This version keeps the content but moves to Next.js, a typed content model and a calmer editorial design."
+            ]
+          },
+          {
+            "title": "Approach",
+            "paragraphs": ["Content lives in typed data, pages are statically exported, and the contact form validates every field before sending."],
+            "steps": [
+              { "title": "Content", "text": "Projects, posts and resume data kept in one typed module." },
+              { "title": "Design", "text": "A paper-and-hairline look with light and dark themes." },
+              { "title": "Ship", "text": "Static export deployed to GitHub Pages." }
+            ]
+          },
+          {
+            "title": "Reflection",
+            "paragraphs": ["Separating content from layout made the site much easier to extend and to keep consistent."]
+          }
+        ]
+      }
+    },
+    "posts": {
+      "rebuilding-my-portfolio": {
+        "title": "Rebuilding my portfolio",
+        "summary": "Why I moved from Create React App to Next.js, and what I changed along the way.",
+        "sections": [
+          {
+            "title": "Why rebuild",
+            "paragraphs": [
+              "My first portfolio did its job, but it was one long scroll with the content tangled into the layout.",
+              "I wanted separate pages for work, writing, about and resume, and a structure I could grow without rewriting."
+            ]
+          },
+          {
+            "title": "What changed",
+            "paragraphs": ["Content now lives in typed data, each project has its own page, and the design is quieter so the work stands out."]
+          },
+          {
+            "title": "What is next",
+            "paragraphs": ["More case studies, and writing about what I learn as I build."]
+          }
+        ]
+      }
+    }
+  }
+}

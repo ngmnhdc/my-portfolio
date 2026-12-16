@@ -1,37 +1,44 @@
 import { GeistMono } from 'geist/font/mono'
-import { GeistSans } from 'geist/font/sans'
 import type { Metadata } from 'next'
 import { Dock } from '~/components/dock'
 import { Footer } from '~/components/footer'
+import { LocaleProvider } from '~/components/locale-provider'
 import { ThemeProvider } from '~/components/theme'
-import { profile } from '~/lib/content'
+import { profileData } from '~/lib/content'
+import { LOCALE_SCRIPT } from '~/lib/i18n/config'
+import en from '~/messages/en.json'
 import { THEME_SCRIPT } from '~/lib/theme'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: { default: profile.name + ' | ' + profile.role, template: '%s — ' + profile.name },
-  description: 'Portfolio of ' + profile.name + ', a frontend developer and UI designer in Ho Chi Minh City.',
+  title: { default: profileData.name + ' | ' + en.content.profile.role, template: '%s — ' + profileData.name },
+  description: 'Portfolio of ' + profileData.name + ', a frontend developer in Ho Chi Minh City.',
 }
 
 /** Root layout: theme, ambient background, dock and footer. */
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning className={GeistSans.variable + ' ' + GeistMono.variable}>
+    <html lang="en" suppressHydrationWarning className={GeistMono.variable}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: LOCALE_SCRIPT }} />
+        <noscript>
+          <style>{'html[data-locale-pending] body{visibility:visible}'}</style>
+        </noscript>
       </head>
       <body className="flex min-h-screen flex-col">
         <ThemeProvider>
-          <div className="paper-grain" aria-hidden />
-          <div className="column-guides" aria-hidden>
-            <span className="column-guide-v" />
-            <span className="column-guide-v" />
-          </div>
-          <main className="site-column flex-1 pt-6">
-            <div className="section-rule pt-10">{children}</div>
-          </main>
-          <Footer />
-          <Dock />
+          <LocaleProvider>
+            <div className="column-guides" aria-hidden>
+              <span className="column-guide-v" />
+              <span className="column-guide-v" />
+            </div>
+            <main className="site-column flex-1 pt-6">
+              <div className="section-rule pt-10">{children}</div>
+            </main>
+            <Footer />
+            <Dock />
+          </LocaleProvider>
         </ThemeProvider>
       </body>
     </html>
