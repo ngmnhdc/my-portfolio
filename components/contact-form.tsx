@@ -67,7 +67,7 @@ export function ContactForm() {
         />
       </label>
       {errors.name && (
-        <span role="alert" className="-mt-3 text-xs text-[var(--signal)]">
+        <span role="alert" className="-mt-3 text-body-md text-signal">
           {t(`errors.${errors.name}`)}
         </span>
       )}
@@ -85,7 +85,7 @@ export function ContactForm() {
         />
       </label>
       {errors.email && (
-        <span role="alert" className="-mt-3 text-xs text-[var(--signal)]">
+        <span role="alert" className="-mt-3 text-body-md text-(--signal)">
           {t(`errors.${errors.email}`)}
         </span>
       )}
@@ -103,7 +103,7 @@ export function ContactForm() {
         />
       </label>
       {errors.message && (
-        <span role="alert" className="-mt-3 text-xs text-[var(--signal)]">
+        <span role="alert" className="-mt-3 text-body-md text-(--signal)">
           {t(`errors.${errors.message}`)}
         </span>
       )}

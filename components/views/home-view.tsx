@@ -1,11 +1,10 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
-import Image from 'next/image'
 import Link from 'next/link'
 import { PageTitle } from '~/components/page-title'
+import { PrintImage } from '~/components/print-image'
 import { ExperienceTimeline, PostRow, ProjectRow, SectionTitle } from '~/components/ui'
-import { asset } from '~/lib/asset'
 import { useContent } from '~/lib/i18n/content'
 import { ROUTES } from '~/lib/routes'
 import { enterDelay, HERO_PORTRAIT_DELAY, LIST_STAGGER, SECTION_DELAY, SHOW_THINKING, WORK_LIST_DELAY } from '~/lib/ui'
@@ -18,10 +17,10 @@ export function HomeView() {
   return (
     <>
       <PageTitle />
-      <div className="flex flex-col-reverse justify-between gap-10 sm:flex-row sm:items-start">
-        <div className="enter max-w-[19rem]">
+      <div className="flex flex-col-reverse justify-between gap-10 sm:flex-row items-center">
+        <div className="enter">
           <p className="page-eyebrow">{profile.eyebrow}</p>
-          <h1 className="mt-3 text-[1.75rem] font-semibold leading-tight tracking-[-0.03em]">{profile.headline}</h1>
+          <h1 className="mt-3 text-heading-lg-semibold">{profile.headline}</h1>
           <div className="mt-4 flex flex-col gap-3">
             {profile.bio.map((paragraph) => (
               <p key={paragraph} className="page-introduction">
@@ -30,14 +29,14 @@ export function HomeView() {
             ))}
           </div>
         </div>
-        <div className="enter w-[9.35rem] shrink-0 sm:w-48" style={enterDelay(HERO_PORTRAIT_DELAY)}>
-          <Image
-            src={asset('/images/avatar.jpg')}
+        <div className="enter w-40 shrink-0 sm:w-48" style={enterDelay(HERO_PORTRAIT_DELAY)}>
+          <PrintImage
+            src="/images/about.jpg"
             alt={profile.name}
             width={384}
             height={384}
             priority
-            className="aspect-square rounded-[2px] object-cover shadow-[0_0_0_1px_var(--border)] grayscale-[0.3]"
+            className="aspect-square rounded-full shadow-[0_0_0_1px_var(--border)]"
           />
         </div>
       </div>

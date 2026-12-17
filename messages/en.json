@@ -102,21 +102,23 @@
   },
   "content": {
     "profile": {
-      "eyebrow": "Frontend developer · 4 years of experience",
+      "name": "Nguyen Thai Minh Duc",
+      "eyebrow": "Frontend developer · 5 years of experience",
       "role": "Frontend Developer",
-      "headline": "Clean interfaces, built with care.",
+      "headline": "Nguyen Thai Minh Duc",
       "bio": [
-        "Frontend developer with 4 years of experience building responsive, high-performance web apps in Angular and React.",
+        "Frontend developer with 5 years of experience building responsive, high-performance web apps in Angular and React.",
         "I have shipped a sports social network, a real estate CRM, a travel marketplace and an enterprise asset system, and I care most about clean component architecture, UI/UX and performance."
       ],
       "location": "Cau Kieu Ward, Ho Chi Minh City, Vietnam"
     },
     "now": "Building the frontend of a sports social platform in Angular: a live newsfeed, real-time chat, livestreams and an ads system.",
     "highlights": [
-      "Component-based UIs in Angular and React, written in TypeScript.",
-      "RESTful API integration and state management, with cross-browser compatibility.",
-      "Responsive, user-friendly interfaces tuned for performance.",
-      "Agile and Scrum delivery alongside backend, UI/UX, QA and product teams.",
+      "Strong knowledge of Angular, React and TypeScript, building component-based UIs.",
+      "Experienced in HTML5, CSS3, Tailwind CSS and PrimeNG, turning Figma designs into responsive, cross-browser interfaces.",
+      "Experienced in handling complete UI states, reactive forms with validation, and RESTful API integration with state management.",
+      "Familiar with micro-frontend architecture, performance optimization, unit testing and Git workflows.",
+      "Agile and Scrum delivery alongside BE, UI/UX, QA and product teams.",
       "UI/UX best practices and R&D on new technologies."
     ],
     "education": {
@@ -125,20 +127,6 @@
         "degree": "Bachelor of Information Technology"
       }
     },
-    "convictions": [
-      {
-        "title": "Clarity beats cleverness.",
-        "text": "If a layout needs explaining, it needs another pass."
-      },
-      {
-        "title": "Build the whole thing.",
-        "text": "A page is finished when it handles loading, errors, empty states and small screens, not just the happy path."
-      },
-      {
-        "title": "Keep learning in public.",
-        "text": "Every project is a chance to try one thing I have not done before."
-      }
-    ],
     "experience": {
       "sports-social": {
         "title": "Sports Social Platform",
@@ -146,11 +134,15 @@
         "period": "Aug 2025 - Now",
         "summary": "A sports-focused social network that connects fans with professional athletes.",
         "features": [
-          "Newsfeed with post creation and live match scores",
+          "Newsfeed with live match scores, and post creation with rich-text editing and media upload",
           "Comments, shares and reactions",
           "Subscriptions, friend management and user profiles",
-          "Real-time chat and livestreams",
-          "Advertisement management system"
+          "Real-time chat",
+          "Livestreams, with schedule, fixture settings and stream key setup screens built from Figma designs",
+          "Advertisement system: a brand portal with brand profile setup and a multi-step ad creation flow with validated forms",
+          "AGC dashboard with data tables, filters and API integration",
+          "Responsive guest pages displayed in the mobile app's webview",
+          "Responsive HTML email templates, with template data defined together with the backend team"
         ],
         "duties": [
           "Built and maintained responsive, reusable and scalable Angular components.",

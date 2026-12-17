@@ -26,7 +26,7 @@ export function PageHeader({ eyebrow, title, intro }: { eyebrow: string; title: 
   return (
     <header className="enter">
       <p className="page-eyebrow">{eyebrow}</p>
-      <h1 className="mt-3 text-[1.75rem] font-semibold leading-tight tracking-[-0.03em] text-foreground">{title}</h1>
+      <h1 className="mt-3 text-heading-lg-semibold text-foreground">{title}</h1>
       {intro && <p className="page-introduction mt-3">{intro}</p>}
     </header>
   )
@@ -40,7 +40,7 @@ export function ProjectRow({ project }: { project: Project }) {
         <PrintImage src={project.image} width={128} height={88} className="h-full w-full rounded-[1px]" />
       </span>
       <span className="min-w-0 shrink">
-        <span className="block truncate text-xs text-muted-foreground">
+        <span className="block truncate text-body-md text-muted-foreground">
           {project.number} · {project.category}
         </span>
         <span className="blog-row-title block">{project.title}</span>
@@ -81,7 +81,7 @@ export function Prose({ sections }: { sections: Section[] }) {
             <ol>
               {section.steps.map((step, index) => (
                 <li key={step.title} className="hairline-top flex gap-4 py-3">
-                  <span className="font-mono text-xs text-muted-foreground">{String(index + 1).padStart(2, '0')}</span>
+                  <span className="font-mono text-body-md text-muted-foreground">{String(index + 1).padStart(2, '0')}</span>
                   <span>
                     <strong className="font-medium text-foreground">{step.title}.</strong> {step.text}
                   </span>
@@ -99,7 +99,7 @@ export function Prose({ sections }: { sections: Section[] }) {
 function TimelineBullets({ label, items }: { label?: string; items: string[] }) {
   return (
     <>
-      {label && <p className="mt-4 font-mono text-xs text-muted-foreground uppercase">{label}</p>}
+      {label && <p className="mt-4 font-mono text-body-md text-muted-foreground uppercase">{label}</p>}
       <ul className="page-introduction mt-2 flex list-disc flex-col gap-1 pl-5 marker:text-muted-foreground">
         {items.map((item) => (
           <li key={item}>{item}</li>
@@ -120,10 +120,10 @@ export function ExperienceTimeline({ items, detailed = false }: { items: Experie
           <span className="timeline-star" aria-hidden>
             <StarIcon />
           </span>
-          <p className="font-mono text-xs tracking-[0.02em] text-muted-foreground">{item.period}</p>
+          <p className="font-mono text-body-md tracking-[0.02em] text-muted-foreground">{item.period}</p>
           <p className="mt-2 flex flex-wrap items-baseline gap-x-3">
             <span className="font-medium text-foreground font-mono uppercase">{item.title}</span>
-            <span className="font-mono text-xs tracking-[0.02em] text-muted-foreground">{item.role}</span>
+            <span className="font-mono text-body-md tracking-[0.02em] text-muted-foreground">{item.role}</span>
           </p>
           <ul className="mt-2 flex flex-wrap gap-1.5">
             {item.stack.map((skill) => (
@@ -148,10 +148,15 @@ export function ExperienceTimeline({ items, detailed = false }: { items: Experie
 /** Skills as bordered mono chips, grouped under small labels. */
 export function SkillGroups({ groups }: { groups: SkillGroup[] }) {
   return (
-    <div className="mt-4 flex flex-col gap-6">
+    <div className="mt-6 flex flex-col gap-4">
       {groups.map(({ group, items }) => (
         <div key={group}>
-          <p className="mb-3 font-mono text-[0.6875rem] tracking-[0.08em] text-muted-foreground uppercase">{group}</p>
+          <p className="mb-2 flex items-center gap-3 font-mono text-muted-foreground uppercase">
+            <span className="item-star size-3.5" aria-hidden>
+              <StarIcon />
+            </span>
+            {group}
+          </p>
           <ul className="flex flex-wrap gap-2">
             {items.map((item) => (
               <li key={item} className="skill-chip">

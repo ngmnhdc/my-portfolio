@@ -1,6 +1,7 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
+import { StarIcon } from '~/components/icons'
 import { PageTitle } from '~/components/page-title'
 import { ExperienceTimeline, PageHeader, SectionTitle, SkillGroups } from '~/components/ui'
 import { asset } from '~/lib/asset'
@@ -30,8 +31,11 @@ export function ResumeView() {
         <p className="page-introduction mt-4">{profile.bio.join(' ')}</p>
         <ul className="mt-4">
           {highlights.map((item) => (
-            <li key={item} className="hairline-top page-introduction py-3">
-              {item}
+            <li key={item} className="hairline-top page-introduction flex gap-3 py-3">
+              <span className="item-star mt-0.5 size-3.5" aria-hidden>
+                <StarIcon />
+              </span>
+              <span>{item}</span>
             </li>
           ))}
         </ul>
@@ -74,7 +78,7 @@ export function ResumeView() {
                 <span className="shrink-0 text-muted-foreground tabular-nums">{project.date}</span>
               </div>
               <p className="page-introduction">{project.summary}</p>
-              <p className="text-xs text-muted-foreground">{project.stack.join(' · ')}</p>
+              <p className="text-body-md text-muted-foreground">{project.stack.join(' · ')}</p>
             </li>
           ))}
         </ul>

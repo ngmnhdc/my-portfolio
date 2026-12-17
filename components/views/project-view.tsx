@@ -23,7 +23,7 @@ export function ProjectView({ slug }: { slug: string }) {
       </Link>
       <header className="enter mt-8">
         <p className="page-eyebrow">{project.category}</p>
-        <h1 className="mt-3 text-[1.75rem] font-semibold leading-tight tracking-[-0.03em]">{project.title}</h1>
+        <h1 className="mt-3 text-heading-lg-semibold">{project.title}</h1>
         <p className="page-introduction mt-3">{project.summary}</p>
       </header>
       <dl className="spec-plate mt-8">
